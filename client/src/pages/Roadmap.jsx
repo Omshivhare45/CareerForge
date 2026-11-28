@@ -39,6 +39,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { analyzeDsaProfile, DSA_LEVELS, DSA_LANGUAGE_LABELS, getDsaBadgeForLevel, getStreakRank, normalizeDsaLanguage } from '../utils/dsaPersonalization';
 import { STRIVER_A2Z_SHEET } from '../utils/striverA2ZContent';
 import { DSAWorkspacePage } from '../features/dsa/components/DSAWorkspacePage';
+import './devopsRoadmap.css';
 
 // Beautiful gamified icons for DSA and Generic roadmaps
 const getLevelIcon = (index, domainSlug) => {
@@ -92,9 +93,13 @@ const Roadmap = () => {
 
   const activeDomainId = user?.activeDomain?._id || user?.activeDomain || user?.selectedDomain?._id || user?.selectedDomain;
   const requested = params.get('domain') || location.state?.domainId;
-  const explicitDomain = /^[\w-]+$/.test(requested || '') ? requested : activeDomainId;
-  const directory = useCurriculum(explicitDomain ? null : '/domains');
+  const requestedId = /^[a-f\d]{24}$/i.test(String(requested || '')) ? String(requested) : null;
+  const requestedSlug = requested && !requestedId ? String(requested).toLowerCase() : null;
+  const directory = useCurriculum(requestedId ? null : '/domains');
   const domains = directory.data?.data;
+  const requestedBySlug = requestedSlug && domains?.find(d => d.slug === requestedSlug);
+  const requestedDomainId = requestedId || requestedBySlug?._id;
+  const explicitDomain = requested !== undefined && requested !== null ? requestedDomainId : activeDomainId;
   const domainId = explicitDomain || (domains?.find(d => d.slug === 'dsa') || domains?.[0])?._id;
   const roadmap = useCurriculum(domainId ? paths.domain(domainId) : null);
   const domainData = roadmap.data?.data;
@@ -179,6 +184,7 @@ const Roadmap = () => {
   };
 
   if (directory.loading || roadmap.loading) return <ContentSkeleton title="Loading your roadmap" />;
+  if (requestedSlug && !requestedBySlug) return <p className="px-6 py-12 text-center">Roadmap not found. <Link className="underline" to="/domains">Browse domains</Link></p>;
   
   if (!domainData) return <p className="px-6 py-12 text-center">Roadmap unavailable. <Link className="underline" to="/domains">Browse domains</Link></p>;
 
@@ -288,7 +294,21 @@ const Roadmap = () => {
   }
 
   return (
-    <div className="pb-20 max-w-6xl mx-auto px-6 pt-10 transition-colors duration-300">
+    <div className={'pb-20 max-w-6xl mx-auto px-6 pt-10 transition-colors duration-300' + (domain.slug === 'devops' ? ' roadmap-devops' : '')}>
+      {domain.slug === 'devops' && (
+        <header className="roadmap-devops__summary">
+          <div>
+            <p className="roadmap-devops__eyebrow">Learning roadmap</p>
+            <h1>{domain.name}</h1>
+            <p className="roadmap-devops__description">{domain.shortDescription}</p>
+          </div>
+          <div className="roadmap-devops__stats" aria-label="Roadmap details">
+            <span>Beginner to Advanced</span>
+            <span>{phases.length} Core Modules</span>
+            <span>CareerForge Completion Badge</span>
+          </div>
+        </header>
+      )}
 
       {/* Segmented View Switcher */}
       {isDSA && (

@@ -30,13 +30,14 @@ const domains = [
     order: 3
   },
   {
-    name: 'DevOps',
+    name: 'Cloud Computing & DevOps',
     slug: 'devops',
-    shortDescription: 'Automate, deploy, and scale software with CI/CD.',
+    shortDescription: 'Master Linux, networking, Docker, Kubernetes, CI/CD, Terraform, cloud infrastructure, and observability.',
     icon: '⚙️',
-    color: '#ef4444',
-    difficultyLevel: 'intermediate',
-    estimatedDuration: '5-7 months',
+    color: '#1B8A7A',
+    difficultyLevel: 'beginner',
+    estimatedDuration: '6 core modules',
+    isActive: true,
     order: 4
   },
   {

@@ -8,7 +8,7 @@ const pathways = [
   { title: 'Data Structures & Algorithms', description: 'Master problem solving and ace top tech interviews.', icon: FiGitBranch, detail: FiLayers, accent: '#a8b1ff' },
   { title: 'Full Stack Web Development', description: 'Build scalable web apps from frontend to backend.', icon: FiCode, detail: FiBox, accent: '#f8ae87' },
   { title: 'Data Science & Machine Learning', description: 'Dive into analytics, pandas, and neural networks.', icon: FiActivity, detail: FiCpu, accent: '#88d8e3' },
-  { title: 'Cloud Computing & DevOps', description: 'Learn AWS, Docker, Kubernetes and CI/CD pipelines.', icon: FiCloud, detail: FiLayers, accent: '#99d1ff' },
+  { title: 'Cloud Computing & DevOps', description: 'Master Linux, networking, containers, Kubernetes, CI/CD, Terraform, and cloud operations.', icon: FiCloud, detail: FiLayers, accent: '#1B8A7A' },
   { title: 'System Design', description: 'Architect highly scalable and distributed systems.', icon: FiLayers, detail: FiCpu, accent: '#bfb0f4' },
   { title: 'Cybersecurity', description: 'Ethical hacking, network security, and cryptography.', icon: FiShield, detail: FiCode, accent: '#9edcc5' },
 ];

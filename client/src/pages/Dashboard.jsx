@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
-import { FiArrowRight, FiAward, FiBookOpen, FiCode, FiZap } from 'react-icons/fi';
+import { FiArrowRight, FiAward, FiBookOpen, FiCode, FiSearch, FiZap } from 'react-icons/fi';
 import toast from 'react-hot-toast';
 import { useAuth } from '../context/AuthContext';
 import { getDomainDirectory } from '../api/curriculum';
@@ -29,6 +29,7 @@ function DashboardContent({ user, refreshUser }) {
   const [domainsFailed, setDomainsFailed] = useState(false);
   const [selection, setSelection] = useState(null);
   const [domainReload, setDomainReload] = useState(0);
+  const [domainSearch, setDomainSearch] = useState('');
 
   useEffect(() => {
     let active = true;
@@ -63,6 +64,11 @@ function DashboardContent({ user, refreshUser }) {
     : 0;
 
   const { available, upcoming } = partitionDomains(domains || []);
+  const searchTerm = domainSearch.trim().toLowerCase();
+  const matchesSearch = (domain) => !searchTerm ||
+    `${domain.name} ${domain.slug} ${domain.shortDescription || ''}`.toLowerCase().includes(searchTerm);
+  const availableDomains = available.filter(matchesSearch);
+  const upcomingDomains = upcoming.filter(matchesSearch);
 
   const selectDomain = async (domainId, lessonPath) => {
     if (selection) return;
@@ -124,18 +130,27 @@ function DashboardContent({ user, refreshUser }) {
       )}
 
       <section id="domains" aria-labelledby="learning-domains" className="pathway-section">
-        <div className="mb-5">
+        <div className="mb-5 flex flex-wrap items-end justify-between gap-4">
+          <div>
           <h2 id="learning-domains" className="dashboard-section-title">
             Choose your <em className="dashboard-heading-accent">pathway.</em>
           </h2>
           <p className="mt-2 text-base text-[var(--land-nav)]">Choose an available track, follow its roadmap, and practice as you learn.</p>
           {user && <Link to="/career-guide" className="pathway-link mt-2 inline-block text-sm font-extrabold">Career guide</Link>}
+          </div>
+          <label className="flex min-h-11 w-full items-center gap-2 rounded-xl border border-[var(--border)] bg-[var(--bg-card)] px-3 text-[var(--text-muted)] shadow-sm sm:w-72">
+            <FiSearch aria-hidden="true" />
+            <input type="search" aria-label="Search learning paths" placeholder="Search learning paths"
+              value={domainSearch} onChange={(event) => setDomainSearch(event.target.value)}
+              className="min-w-0 flex-1 bg-transparent text-sm font-semibold text-[var(--text-main)] outline-none placeholder:text-[var(--text-muted)]" />
+          </label>
         </div>
         {domainsFailed ? <p role="status">Domains are unavailable. <button className="pathway-link underline" type="button" onClick={() => setDomainReload((count) => count + 1)}>Try again</button></p>
           : domains === null ? <div role="status" aria-label="Loading domains" className="pathway-grid">{[0, 1, 2].map((key) => <div key={key} className="h-52 animate-pulse rounded-3xl border border-[var(--border)] bg-[var(--land-bg)] motion-reduce:animate-none" />)}</div>
           : domains.length === 0 ? <p className="text-sm text-[var(--land-nav)]">No learning domains are available yet.</p>
-          : <div className="pathway-grid">
-            {available.map((domain) => {
+          : !availableDomains.length && !upcomingDomains.length ? <p className="text-sm text-[var(--land-nav)]">No learning paths match that search.</p>
+          : availableDomains.length > 0 && <div className="pathway-grid">
+            {availableDomains.map((domain) => {
               const selected = domain._id === activeDomainId;
               return <PathwayCard key={domain._id} domain={domain} selected={selected}
                 progress={user ? Number(progress(domain.slug).overallProgress) || 0 : undefined}
@@ -145,15 +160,15 @@ function DashboardContent({ user, refreshUser }) {
       </section>
 
       {!domainsFailed && domains !== null && <section className="pathway-section" aria-labelledby="upcoming-domains">
-        {!available.length && <p className="mb-6 text-sm text-[var(--land-nav)]">No tracks are available right now. Please check back soon.</p>}
-        {upcoming.length > 0 && <>
+        {!availableDomains.length && !searchTerm && <p className="mb-6 text-sm text-[var(--land-nav)]">No tracks are available right now. Please check back soon.</p>}
+        {upcomingDomains.length > 0 && <>
           <div className="mb-5 flex flex-wrap items-end justify-between gap-2">
             <div>
               <h2 id="upcoming-domains" className="text-2xl font-black">Coming Soon</h2>
               <p className="mt-1 text-sm font-semibold text-[var(--land-nav)]">More pathways to explore as they become available.</p>
             </div>
           </div>
-          <div className="pathway-grid">{upcoming.map((domain) => <PathwayCard key={domain._id} domain={domain} comingSoon />)}</div>
+          <div className="pathway-grid">{upcomingDomains.map((domain) => <PathwayCard key={domain._id} domain={domain} comingSoon />)}</div>
         </>}
       </section>}
 

@@ -1,4 +1,4 @@
-const { insertMissing, runSeedCli } = require('./seedSafety');
+const { insertMissing, upsertSeeded, runSeedCli } = require('./seedSafety');
 
 const User = require('../models/User');
 const Domain = require('../models/Domain');
@@ -25,6 +25,16 @@ const cloudCredits = [
   { title: 'Render Free Tier', description: 'Free web services and databases', link: 'https://render.com/', platform: 'Render', icon: '⚡', category: 'hosting', order: 10 },
   { title: 'Railway Free Plan', description: 'Deploy apps with free monthly credits', link: 'https://railway.app/', platform: 'Railway', icon: '🚂', category: 'hosting', order: 11 }
 ];
+
+const devopsAssessmentLinks = [
+  'https://overthewire.org/wargames/bandit/',
+  'https://learngitbranching.js.org/',
+  'https://docs.docker.com/get-started/workshop/',
+  'https://docs.github.com/en/actions/quickstart',
+  'https://kubernetes.io/docs/tutorials/kubernetes-basics/',
+  'https://developer.hashicorp.com/terraform/tutorials'
+];
+
 async function seedDB(admin) {
   // Seed cloud credits (upsert by title)
   for (const credit of cloudCredits) {
@@ -42,38 +52,69 @@ async function seedDB(admin) {
   // Seed domains and their phases/topics (upsert-based to preserve ObjectIds)
   for (const domainInfo of domainData) {
     const phases = phaseData[domainInfo.slug] || [];
-    const domain = await insertMissing(Domain,
+    const isDevOps = domainInfo.slug === 'devops';
+    const saveCurriculum = isDevOps ? upsertSeeded : insertMissing;
+    const totalTopics = phases.reduce((total, phase) => total + (topicData[`${domainInfo.slug}:${phase.phaseNumber}`] || []).length, 0);
+    const domain = await saveCurriculum(Domain,
       { slug: domainInfo.slug },
-      { ...domainInfo, totalPhases: phases.length }
+      { ...domainInfo, totalPhases: phases.length, totalTopics }
     );
     console.log(`📁 Domain: ${domain.name}`);
+
+    if (isDevOps) {
+      const archivedPhases = await Phase.find({ domainId: domain._id, phaseNumber: { $gte: phases.length } })
+        .select('_id').lean();
+      const archivedPhaseIds = archivedPhases.map(phase => phase._id);
+      if (archivedPhaseIds.length) {
+        await Phase.updateMany({ _id: { $in: archivedPhaseIds } }, { $set: { isActive: false } });
+        await Promise.all([
+          Topic.updateMany({ phaseId: { $in: archivedPhaseIds } }, { $set: { isActive: false } }),
+          Assessment.updateMany({ phaseId: { $in: archivedPhaseIds } }, { $set: { isActive: false } }),
+          Badge.updateMany({ phaseId: { $in: archivedPhaseIds } }, { $set: { isActive: false } })
+        ]);
+      }
+      await User.updateMany(
+        { 'domainsProgress.devops.currentPhase': { $gte: phases.length } },
+        { $set: { 'domainsProgress.devops.currentPhase': phases.length - 1 } }
+      );
+    }
 
     for (const phaseInfo of phases) {
       // Shift phaseNumber to start at 0 if the domain is not already 0-indexed (like WebDev and DSA)
       const needsShift = (domain.slug !== 'dsa' && domain.slug !== 'web-development');
       const adjustedPhaseNumber = needsShift ? (phaseInfo.phaseNumber - 1) : phaseInfo.phaseNumber;
 
-      const phase = await insertMissing(Phase,
+      const phase = await saveCurriculum(Phase,
         { domainId: domain._id, phaseNumber: adjustedPhaseNumber },
         {
           ...phaseInfo,
           phaseNumber: adjustedPhaseNumber,
           domainId: domain._id,
-          order: adjustedPhaseNumber
+          order: adjustedPhaseNumber,
+          isActive: true
         }
       );
 
       // Add topics for this phase if available (lookup using the original phaseNumber key)
       const topicKey = `${domain.slug}:${phaseInfo.phaseNumber}`;
       const topics = topicData[topicKey] || [];
+      if (isDevOps && topics.length) {
+        await Topic.updateMany(
+          { domainId: domain._id, phaseId: phase._id, order: { $in: topics.map(topic => topic.order) } },
+          { $set: { isActive: false } }
+        );
+      }
       for (const topicInfo of topics) {
-        const topic = await insertMissing(Topic,
-          { domainId: domain._id, phaseId: phase._id, title: topicInfo.title },
-          { ...topicInfo, phaseId: phase._id, domainId: domain._id }
+        const topicIdentity = isDevOps
+          ? { domainId: domain._id, phaseId: phase._id, order: topicInfo.order }
+          : { domainId: domain._id, phaseId: phase._id, title: topicInfo.title };
+        const topic = await saveCurriculum(Topic,
+          topicIdentity,
+          { ...topicInfo, phaseId: phase._id, domainId: domain._id, isActive: true }
         );
           
         // Create topic completion badge (One video = One badge)
-        await insertMissing(Badge,
+        await saveCurriculum(Badge,
           { domainId: domain._id, phaseId: phase._id, topicId: topic._id, type: 'topic-completion' },
           {
             name: `${topic.title} Badge`,
@@ -84,32 +125,39 @@ async function seedDB(admin) {
             topicId: topic._id,
             type: 'topic-completion',
             unlockCondition: `Complete the ${topic.title} topic`,
-            order: topic.order
+            order: topic.order,
+            isActive: true
           }
         );
       }
 
       // Add default assessment for each phase
-      await insertMissing(Assessment,
+      await saveCurriculum(Assessment,
         { domainId: domain._id, phaseId: phase._id },
         {
           phaseId: phase._id,
           domainId: domain._id,
-          title: `${phase.name} Assessment`,
-          description: `Assessment for ${phase.name}`,
-          type: 'custom',
-          platform: 'HackerRank',
-          assessmentLink: 'ADMIN_WILL_ADD_HACKERRANK_ASSESSMENT_LINK',
+          title: isDevOps ? `${phase.name} Knowledge Check` : `${phase.name} Assessment`,
+          description: isDevOps
+            ? `Review the module concepts and complete the linked practical exercise for ${phase.name}.`
+            : `Assessment for ${phase.name}`,
+          type: isDevOps ? 'external' : 'custom',
+          platform: isDevOps ? 'Other' : 'HackerRank',
+          assessmentLink: isDevOps
+            ? devopsAssessmentLinks[phaseInfo.phaseNumber - 1]
+            : 'ADMIN_WILL_ADD_HACKERRANK_ASSESSMENT_LINK',
           passingScore: 60,
-          difficultyRating: phase.phaseNumber <= 3 ? 'beginner' : phase.phaseNumber <= 7 ? 'intermediate' : 'advanced',
+          difficultyRating: phase.phaseNumber <= 1 ? 'beginner' : phase.phaseNumber <= 3 ? 'intermediate' : 'advanced',
           maxAttempts: 3,
           unlocksNextPhase: true,
-          order: phase.phaseNumber
+          adminEditable: true,
+          order: phase.phaseNumber,
+          isActive: true
         }
       );
 
       // Add phase badge
-      await insertMissing(Badge,
+      await saveCurriculum(Badge,
         { domainId: domain._id, phaseId: phase._id, type: 'phase-completion' },
         {
           name: `${phase.name} Badge`,
@@ -119,22 +167,24 @@ async function seedDB(admin) {
           phaseId: phase._id,
           type: 'phase-completion',
           unlockCondition: `Complete all topics in ${phase.name} and pass assessment`,
-          order: phase.phaseNumber
+          order: phase.phaseNumber,
+          isActive: true
         }
       );
     }
 
     // Domain completion badge
-    await insertMissing(Badge,
+    await saveCurriculum(Badge,
       { domainId: domain._id, type: 'domain-completion' },
       {
         name: `${domain.name} Master`,
-        description: `Completed the entire ${domain.name} roadmap`,
+        description: `Completed the entire ${domain.name} roadmap. This is a CareerForge learning badge, not an external certification.`,
         icon: '🏆',
         domainId: domain._id,
         type: 'domain-completion',
         unlockCondition: `Complete all ${phases.length} phases in ${domain.name}`,
-        order: 999
+        order: 999,
+        isActive: true
       }
     );
   }

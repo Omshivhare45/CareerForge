@@ -20,6 +20,29 @@
   transition: border-color .25s ease, box-shadow .25s ease;
 }
 
+.pathway-card--devops {
+  border: 1px solid rgba(255, 255, 255, .9);
+  border-radius: 1.5rem;
+  background: rgba(255, 255, 255, .75);
+  backdrop-filter: blur(24px);
+  color: #173d37;
+  box-shadow: 0 12px 32px rgba(27, 138, 122, .08);
+}
+.pathway-card--devops .pathway-card__stage {
+  border-color: rgba(27, 138, 122, .16);
+  background: radial-gradient(ellipse at 70% 20%, #dff3ee, #f8fcfb 72%);
+}
+.pathway-card--devops .pathway-card__emblem { color: #1b8a7a; }
+.pathway-card--devops .pathway-card__body h3 { color: #173d37; }
+.pathway-card--devops .pathway-card__description { color: #49645f; }
+.pathway-card--devops .pathway-card__body .pathway-card__status {
+  color: #1b8a7a;
+  border-color: rgba(27, 138, 122, .18);
+  background: rgba(27, 138, 122, .08);
+}
+.pathway-card--devops .pathway-card__explore { background: #1b8a7a; }
+.pathway-card--devops .pathway-card__explore:hover { background: #146c60; }
+
 .pathway-card:has(.pathway-card__illustration[src$='domain_webdev.png']) {
   --path-cover-paper: #c5c9c5;
 }
