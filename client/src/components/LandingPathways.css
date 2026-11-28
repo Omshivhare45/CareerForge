@@ -226,6 +226,7 @@ html:has(.cf-footer-dialog[open]) { overflow: hidden; }
 .cf-footer-dialog h2 { font: 650 1.7rem/1.15 Arial,sans-serif; color: #fff; }
 .cf-footer-dialog p { margin: 1rem 0 1.5rem; line-height: 1.6; overflow-wrap: anywhere; }
 .cf-footer-dialog button { background: var(--forge-orange); color: #1b1009; border-radius: .5rem; padding: .55rem 1rem; font-weight: 700; }
+.cf-footer-dialog__link { display: inline-block; margin-right: 1rem; color: #ff9b5a; font-size: .9rem; font-weight: 700; text-decoration: underline; text-underline-offset: .2em; }
 @media (prefers-reduced-motion: no-preference) {
   .cf-footer-dialog[open] article { animation: cf-dialog-enter .22s ease-out both; }
 }

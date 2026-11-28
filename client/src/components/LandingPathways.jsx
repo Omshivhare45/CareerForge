@@ -14,10 +14,16 @@ const pathways = [
 ];
 
 const footerCards = {
-  'About Us': 'We bring roadmaps, video lessons, and coding practice into one workspace. Choose a domain and learn at your own pace.',
-  Terms: 'You can browse lessons as a guest. Sign in to run code and save your learning progress.',
-  'Privacy Policy': 'We store account information and learning progress. For privacy questions or account deletion requests, contact omshivhare666@gmail.com.',
-  Contact: 'For help with a lesson, an account, or a technical issue, email omshivhare666@gmail.com. Include the lesson name if your question is about a specific video.',
+  'About Us': 'CareerForge provides technology roadmaps, learning materials, coding practice, and optional AI-assisted study tools.',
+  'Terms of Service': 'These terms explain account responsibilities, acceptable use, user content, code execution, and the limits of the learning service.',
+  'Privacy Policy': 'The privacy policy explains what account, learning, code, and usage data the platform processes and how to contact us about it.',
+  Contact: 'For support, privacy, and account requests, email omshivhare666@gmail.com or whorhythm@gmail.com.',
+};
+const footerRoutes = {
+  'About Us': '/about',
+  'Terms of Service': '/terms',
+  'Privacy Policy': '/privacy-policy',
+  Contact: '/contact',
 };
 
 export default function LandingPathways() {
@@ -75,6 +81,9 @@ export function LandingFooter() {
           <article>
             <h2 id="cf-footer-dialog-title">{section}</h2>
             <p>{footerCards[section]}</p>
+            <Link className="cf-footer-dialog__link" to={footerRoutes[section]} onClick={() => dialog.current.close()}>
+              Read full details
+            </Link>
             <button type="button" onClick={() => dialog.current.close()}>Close</button>
           </article>
         </dialog>
