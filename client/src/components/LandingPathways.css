@@ -214,3 +214,22 @@
   .cf-path:hover { transform: none; }
   .cf-path:hover .cf-path__assembly { transform: perspective(450px) rotateX(26deg) rotateY(-24deg) rotateZ(-11deg); }
 }
+
+html:has(.forge-landing) { scroll-behavior: smooth; }
+html:has(.cf-footer-dialog[open]) { overflow: hidden; }
+.cf-landing-footer__links button { color: #e4dfda; font-size: .94rem; cursor: pointer; }
+.cf-landing-footer__links button:hover { color: var(--forge-orange); }
+.cf-landing-footer button:focus-visible { outline: 2px solid var(--forge-orange); outline-offset: 4px; }
+.cf-footer-dialog { margin: auto; width: min(26rem,90vw); padding: 0; border: 1px solid #48413c; border-radius: 1rem; background: #141414; color: #eeeae5; }
+.cf-footer-dialog::backdrop { background: #000b; }
+.cf-footer-dialog article { padding: clamp(1.4rem,4vw,2rem); }
+.cf-footer-dialog h2 { font: 650 1.7rem/1.15 Arial,sans-serif; color: #fff; }
+.cf-footer-dialog p { margin: 1rem 0 1.5rem; line-height: 1.6; overflow-wrap: anywhere; }
+.cf-footer-dialog button { background: var(--forge-orange); color: #1b1009; border-radius: .5rem; padding: .55rem 1rem; font-weight: 700; }
+@media (prefers-reduced-motion: no-preference) {
+  .cf-footer-dialog[open] article { animation: cf-dialog-enter .22s ease-out both; }
+}
+@keyframes cf-dialog-enter { from { translate: 0 .5rem; opacity: .6; } to { translate: 0 0; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  html:has(.forge-landing), html:has(.forge-landing) body, .forge-landing { scroll-behavior: auto; }
+}

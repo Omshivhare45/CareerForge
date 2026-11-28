@@ -1,3 +1,4 @@
+import { useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { FiActivity, FiBox, FiCloud, FiCode, FiCpu, FiGitBranch, FiLayers, FiShield } from 'react-icons/fi';
 import logoImg from '../assets/logo-sidebar.png';
@@ -12,12 +13,12 @@ const pathways = [
   { title: 'Cybersecurity', description: 'Ethical hacking, network security, and cryptography.', icon: FiShield, detail: FiCode, accent: '#9edcc5' },
 ];
 
-const footerLinks = [
-  ['/about', 'About Us'],
-  ['/careers', 'Careers'],
-  ['/privacy-policy', 'Privacy Policy'],
-  ['/contact', 'Contact'],
-];
+const footerCards = {
+  'About Us': 'We bring roadmaps, video lessons, and coding practice into one workspace. Choose a domain and learn at your own pace.',
+  Terms: 'You can browse lessons as a guest. Sign in to run code and save your learning progress.',
+  'Privacy Policy': 'We store account information and learning progress. For privacy questions or account deletion requests, contact omshivhare666@gmail.com.',
+  Contact: 'For help with a lesson, an account, or a technical issue, email omshivhare666@gmail.com. Include the lesson name if your question is about a specific video.',
+};
 
 export default function LandingPathways() {
   return (
@@ -54,6 +55,8 @@ export default function LandingPathways() {
 }
 
 export function LandingFooter() {
+  const dialog = useRef(null);
+  const [section, setSection] = useState(null);
   return (
       <footer className="cf-landing-footer">
         <div className="cf-landing-footer__inner">
@@ -62,10 +65,19 @@ export function LandingFooter() {
             <span>CareerForge</span>
           </div>
           <nav aria-label="Footer" className="cf-landing-footer__links">
-            {footerLinks.map(([path, label]) => <Link key={path} to={path}>{label}</Link>)}
+            {Object.keys(footerCards).map(label => <button key={label} type="button" aria-haspopup="dialog"
+              onClick={() => { setSection(label); dialog.current.showModal(); }}>{label}</button>)}
           </nav>
           <small>© 2026 All rights reserved.</small>
         </div>
+        <dialog ref={dialog} className="cf-footer-dialog" aria-labelledby="cf-footer-dialog-title"
+          onClick={event => { if (event.target === dialog.current) dialog.current.close(); }}>
+          <article>
+            <h2 id="cf-footer-dialog-title">{section}</h2>
+            <p>{footerCards[section]}</p>
+            <button type="button" onClick={() => dialog.current.close()}>Close</button>
+          </article>
+        </dialog>
       </footer>
   );
 }

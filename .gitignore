@@ -6,3 +6,4 @@ build/
 *.log
 
 scratch/
+/server/invalid_emails_report.txt
