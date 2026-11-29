@@ -1,5 +1,5 @@
 // Launch lineup only. Curriculum IDs and stored progress remain unchanged.
-const launchedDomains = new Set(['dsa', 'web-development']);
+const launchedDomains = new Set(['dsa', 'web-development', 'devops']);
 export function isDomainAvailable(domain) {
   return Boolean(domain?._id && launchedDomains.has(domain.slug) && domain.isActive !== false);
 }

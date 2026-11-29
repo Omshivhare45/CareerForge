@@ -56,4 +56,16 @@ function insertMissing(Model, identity, data) {
   );
 }
 
-module.exports = { getSeedOptions, runSeedCli, insertMissing };
+function upsertSeeded(Model, identity, data) {
+  const now = new Date();
+  return Model.findOneAndUpdate(
+    identity,
+    {
+      $set: { ...data, ...identity, updatedAt: now },
+      $setOnInsert: { createdAt: now }
+    },
+    { upsert: true, new: true, runValidators: true, setDefaultsOnInsert: true, timestamps: false }
+  );
+}
+
+module.exports = { getSeedOptions, runSeedCli, insertMissing, upsertSeeded };

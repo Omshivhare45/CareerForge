@@ -1,4 +1,4 @@
-import { FiCheckCircle } from 'react-icons/fi';
+import { FiBookOpen, FiCheckCircle, FiExternalLink } from 'react-icons/fi';
 import { motion } from 'framer-motion';
 import RecursionVisualizer from '../../../components/RecursionVisualizer';
 import TopicSidebar from './TopicSidebar';
@@ -188,6 +188,36 @@ export const DSATopicLayout = ({ ctx }) => {
             <div className="flex-1 overflow-y-auto p-6 space-y-6 custom-scrollbar bg-[var(--bg-card)]">
               <VideoPlayer ctx={ctx} variant="devops" />
               <ProblemSection ctx={ctx} variant="noncoding" />
+              {topic.domainId?.slug === 'devops' && (
+                <section className="space-y-5 rounded-2xl border border-[var(--border)] bg-[var(--bg-main)] p-5" aria-label="DevOps lesson resources">
+                  {topic.challenge && (
+                    <div>
+                      <h3 className="flex items-center gap-2 font-black text-[var(--text-main)]"><FiCheckCircle className="text-[var(--primary)]" /> Hands-on lab</h3>
+                      <p className="mt-2 whitespace-pre-wrap text-sm leading-6 text-[var(--text-muted)]">{topic.challenge}</p>
+                    </div>
+                  )}
+                  {topic.theoryNotes && (
+                    <div>
+                      <h3 className="flex items-center gap-2 font-black text-[var(--text-main)]"><FiBookOpen className="text-[var(--primary)]" /> Knowledge check</h3>
+                      <p className="mt-2 whitespace-pre-wrap text-sm leading-6 text-[var(--text-muted)]">{topic.theoryNotes}</p>
+                    </div>
+                  )}
+                  <div className="flex flex-wrap gap-2">
+                    {[
+                      ['Theory', topic.theoryLink],
+                      ['Documentation', topic.documentationLink],
+                      ['Practice lab', topic.practiceLink],
+                      ['Notes', topic.notesLink],
+                      ['More reading', topic.gfgLink]
+                    ].filter(([, url]) => url).map(([label, url]) => (
+                      <a key={label} href={url} target="_blank" rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 rounded-xl border border-[var(--border)] bg-[var(--bg-card)] px-3 py-2 text-xs font-extrabold text-[var(--primary)] hover:border-[var(--primary)]">
+                        {label} <FiExternalLink />
+                      </a>
+                    ))}
+                  </div>
+                </section>
+              )}
             </div>
           ) : (
             <>

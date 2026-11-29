@@ -51,6 +51,7 @@ export default function PathwayCard({ domain, selected, progress, selection, onS
   const [choice, setChoice] = useState(null);
   const navigate = useNavigate();
   const isDsa = domain.slug === 'dsa';
+  const isDevops = domain.slug === 'devops';
   const [opening, setOpening] = useState(false);
   async function chooseTutor(key) {
     if (opening) return;
@@ -73,7 +74,7 @@ export default function PathwayCard({ domain, selected, progress, selection, onS
     } finally { setOpening(false); }
   }
   return (
-    <article className={'pathway-card' + (comingSoon ? ' pathway-card--upcoming' : '')}>
+    <article className={'pathway-card' + (comingSoon ? ' pathway-card--upcoming' : '') + (isDevops ? ' pathway-card--devops' : '')}>
       <DomainArt domain={domain} compact={comingSoon} />
       {comingSoon && <span className="pathway-card__status"><FiLock aria-hidden="true" />Coming soon</span>}
       <div className="pathway-card__body">

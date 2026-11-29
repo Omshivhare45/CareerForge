@@ -170,6 +170,7 @@ const Careers = () => {
           <div className="flex flex-wrap gap-6 text-gray-400 font-bold text-sm">
             <Link to="/about" className="hover:text-white transition-colors">About Us</Link>
             <Link to="/careers" className="hover:text-white transition-colors">Careers</Link>
+            <Link to="/terms" className="hover:text-white transition-colors">Terms of Service</Link>
             <Link to="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link>
             <Link to="/contact" className="hover:text-white transition-colors">Contact</Link>
           </div>

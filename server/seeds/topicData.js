@@ -2056,194 +2056,170 @@ const topicData = {
 ,
   'devops:1': [
     {
-        "title": "Linux Basics",
-        "description": "File system, commands, permissions",
-        "difficulty": "beginner",
-        "estimatedTime": "4 hours",
-        "order": 1,
-        "youtubeLink": "https://www.youtube.com/watch?v=ROjZy1WbCIA"
+      title: 'Linux CLI, Permissions & Process Management',
+      description: 'Navigate the Linux filesystem, manage files and permissions, inspect processes, and automate routine administration with Bash.',
+      difficulty: 'beginner',
+      estimatedTime: '5 hours',
+      order: 1,
+      theoryLink: 'https://linuxjourney.com/',
+      documentationLink: 'https://www.gnu.org/software/bash/manual/bash.html',
+      youtubeLink: 'https://www.youtube.com/watch?v=ROjZy1WbCIA',
+      practiceLink: 'https://overthewire.org/wargames/bandit/',
+      challenge: 'Lab: use a Linux shell to inspect processes, create a least-privilege user, set file permissions, and write a Bash script that reports disk usage.',
+      theoryNotes: 'Knowledge check: explain the difference between a process and a service, and identify which permission bits allow a file to be executed.'
     },
     {
-        "title": "User Management",
-        "description": "Users, groups, sudo",
-        "difficulty": "beginner",
-        "estimatedTime": "2 hours",
-        "order": 2,
-        "youtubeLink": "https://www.youtube.com/watch?v=ROjZy1WbCIA"
+      title: 'Networking, DNS, HTTP/HTTPS & Reverse Proxies',
+      description: 'Trace requests through DNS, TCP/IP, HTTP/HTTPS, and SSH; understand firewalls and load balancing; configure Nginx as a reverse proxy.',
+      difficulty: 'beginner',
+      estimatedTime: '6 hours',
+      order: 2,
+      theoryLink: 'https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview',
+      documentationLink: 'https://docs.nginx.com/nginx/admin-guide/web-server/reverse-proxy/',
+      youtubeLink: 'https://www.youtube.com/watch?v=Wvf0mBNGjXY',
+      practiceLink: 'https://www.cloudflare.com/learning/dns/what-is-dns/',
+      challenge: 'Lab: map a browser request from DNS lookup through HTTPS, then configure a local Nginx reverse proxy and document the firewall rules it needs.',
+      theoryNotes: 'Knowledge check: describe how DNS resolution, TLS, a reverse proxy, and a load balancer differ in a typical web request.'
     }
 ],
   'devops:2': [
     {
-        "title": "Networking Fundamentals",
-        "description": "OSI Model, TCP/IP, IP Addressing",
-        "difficulty": "intermediate",
-        "estimatedTime": "5 hours",
-        "order": 1,
-        "youtubeLink": "https://www.youtube.com/watch?v=Wvf0mBNGjXY"
+      title: 'Git Branching & History Management',
+      description: 'Create and merge branches, resolve conflicts, rebase safely, cherry-pick changes, and compare GitFlow with trunk-based development.',
+      difficulty: 'beginner',
+      estimatedTime: '4 hours',
+      order: 1,
+      theoryLink: 'https://www.atlassian.com/git/tutorials/comparing-workflows',
+      documentationLink: 'https://git-scm.com/book/en/v2',
+      youtubeLink: 'https://www.youtube.com/watch?v=RGOj5yH7evk',
+      practiceLink: 'https://learngitbranching.js.org/',
+      challenge: 'Lab: use a disposable repository to practice a feature branch, an interactive rebase, a cherry-pick, and recovery from a merge conflict.',
+      theoryNotes: 'Knowledge check: choose a suitable workflow for a continuously deployed team and explain when rebasing a shared branch is unsafe.'
     },
     {
-        "title": "DNS & HTTP",
-        "description": "How domain names and web requests work",
-        "difficulty": "beginner",
-        "estimatedTime": "3 hours",
-        "order": 2,
-        "youtubeLink": "https://www.youtube.com/watch?v=Wvf0mBNGjXY"
+      title: 'Collaborative Reviews, GitFlow & Trunk-Based Development',
+      description: 'Keep changes reviewable with pull requests, code reviews, protected branches, short-lived branches, and release workflows.',
+      difficulty: 'intermediate',
+      estimatedTime: '3 hours',
+      order: 2,
+      theoryLink: 'https://docs.github.com/en/pull-requests/collaborating-with-pull-requests',
+      documentationLink: 'https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository',
+      youtubeLink: 'https://www.youtube.com/watch?v=RGOj5yH7evk',
+      practiceLink: 'https://docs.github.com/en/get-started/using-github/github-flow',
+      challenge: 'Lab: open a pull request from a short-lived branch, request a review, respond to feedback, and merge only after checks pass.',
+      theoryNotes: 'Knowledge check: compare GitFlow and trunk-based development, including how each handles release branches and integration risk.'
     }
 ],
   'devops:3': [
     {
-        "title": "Git Fundamentals",
-        "description": "Commits, branching, merging",
-        "difficulty": "beginner",
-        "estimatedTime": "3 hours",
-        "order": 1,
-        "youtubeLink": "https://www.youtube.com/watch?v=RGOj5yH7evk"
+      title: 'Docker Architecture & Optimized Multi-Stage Builds',
+      description: 'Understand images, containers, registries, and the Docker daemon; write small, reproducible multi-stage Dockerfiles.',
+      difficulty: 'intermediate',
+      estimatedTime: '5 hours',
+      order: 1,
+      theoryLink: 'https://docs.docker.com/get-started/',
+      documentationLink: 'https://docs.docker.com/build/building/multi-stage/',
+      youtubeLink: 'https://www.youtube.com/watch?v=3c-iBn73dDE',
+      practiceLink: 'https://docs.docker.com/get-started/workshop/',
+      challenge: 'Lab: containerize a small web service using a multi-stage build, a non-root runtime user, and a minimal production image.',
+      theoryNotes: 'Knowledge check: distinguish an image from a container and explain how multi-stage builds reduce the production image size.'
     },
     {
-        "title": "GitHub Workflows",
-        "description": "Pull requests, code reviews, actions basics",
-        "difficulty": "intermediate",
-        "estimatedTime": "3 hours",
-        "order": 2,
-        "youtubeLink": "https://www.youtube.com/watch?v=RGOj5yH7evk"
+      title: 'Docker Volumes, Networks & Compose',
+      description: 'Persist container data with volumes, connect services with Docker networks, and define repeatable multi-container environments with Compose.',
+      difficulty: 'intermediate',
+      estimatedTime: '4 hours',
+      order: 2,
+      theoryLink: 'https://docs.docker.com/engine/storage/volumes/',
+      documentationLink: 'https://docs.docker.com/compose/',
+      youtubeLink: 'https://www.youtube.com/watch?v=3c-iBn73dDE',
+      practiceLink: 'https://docs.docker.com/compose/gettingstarted/',
+      challenge: 'Lab: run an application and database with Compose, persist database files in a named volume, and expose only the required service ports.',
+      theoryNotes: 'Knowledge check: identify when to use a named volume versus a bind mount and how service discovery works on a Compose network.'
     }
 ],
   'devops:4': [
     {
-        "title": "Bash Scripting Basics",
-        "description": "Variables, loops, conditions",
-        "difficulty": "intermediate",
-        "estimatedTime": "4 hours",
-        "order": 1,
-        "youtubeLink": "https://www.youtube.com/watch?v=v-F3YLd6oMw"
+      title: 'CI/CD Concepts & GitHub Actions',
+      description: 'Build automated checks for commits and pull requests, then promote tested artifacts through a continuous delivery workflow.',
+      difficulty: 'intermediate',
+      estimatedTime: '5 hours',
+      order: 1,
+      theoryLink: 'https://docs.github.com/en/actions/about-github-actions/understanding-github-actions',
+      documentationLink: 'https://docs.github.com/en/actions',
+      youtubeLink: 'https://www.youtube.com/watch?v=j5Zsa_eOXeY',
+      practiceLink: 'https://docs.github.com/en/actions/quickstart',
+      challenge: 'Lab: create a GitHub Actions workflow that installs dependencies, runs tests, builds an artifact, and runs on pull requests.',
+      theoryNotes: 'Knowledge check: explain the difference between continuous integration, continuous delivery, and continuous deployment.'
     },
     {
-        "title": "Automating Tasks",
-        "description": "Cron jobs, script execution",
-        "difficulty": "intermediate",
-        "estimatedTime": "3 hours",
-        "order": 2,
-        "youtubeLink": "https://www.youtube.com/watch?v=v-F3YLd6oMw"
+      title: 'Jenkins Pipelines & Secure Deployments',
+      description: 'Define repeatable Jenkins pipelines, connect build stages, manage credentials safely, and deploy only validated artifacts.',
+      difficulty: 'intermediate',
+      estimatedTime: '4 hours',
+      order: 2,
+      theoryLink: 'https://www.jenkins.io/doc/book/pipeline/',
+      documentationLink: 'https://www.jenkins.io/doc/book/using/using-credentials/',
+      youtubeLink: 'https://www.youtube.com/watch?v=j5Zsa_eOXeY',
+      practiceLink: 'https://www.jenkins.io/doc/pipeline/tour/hello-world/',
+      challenge: 'Lab: write a Jenkinsfile with checkout, test, build, and deploy stages; store deployment credentials in the Jenkins credential store.',
+      theoryNotes: 'Knowledge check: describe how a pipeline should stop on failed tests and why credentials must not be stored in source control.'
     }
 ],
   'devops:5': [
     {
-        "title": "Docker Containers",
-        "description": "Images, Containers, Dockerfile",
-        "difficulty": "intermediate",
-        "estimatedTime": "5 hours",
-        "order": 1,
-        "youtubeLink": "https://www.youtube.com/watch?v=3c-iBn73dDE"
+      title: 'Kubernetes Architecture & Core Workloads',
+      description: 'Explore the control plane and nodes; deploy workloads with Pods, Deployments, Services, and Ingress; configure applications with ConfigMaps and Secrets.',
+      difficulty: 'advanced',
+      estimatedTime: '7 hours',
+      order: 1,
+      theoryLink: 'https://kubernetes.io/docs/concepts/',
+      documentationLink: 'https://kubernetes.io/docs/tutorials/kubernetes-basics/',
+      youtubeLink: 'https://www.youtube.com/watch?v=X48VuDVv0do',
+      practiceLink: 'https://kubernetes.io/docs/tutorials/',
+      challenge: 'Lab: deploy a containerized service, expose it with a Service and Ingress, and pass non-sensitive configuration through a ConfigMap.',
+      theoryNotes: 'Knowledge check: distinguish a Pod, Deployment, Service, and Ingress, and explain why Secrets still require careful access controls.'
     },
     {
-        "title": "Docker Compose",
-        "description": "Multi-container applications",
-        "difficulty": "intermediate",
-        "estimatedTime": "3 hours",
-        "order": 2,
-        "youtubeLink": "https://www.youtube.com/watch?v=3c-iBn73dDE"
+      title: 'Helm, Rollouts & Kubernetes Autoscaling',
+      description: 'Package Kubernetes resources with Helm, perform controlled rollouts, define resource requests and limits, and scale workloads automatically.',
+      difficulty: 'advanced',
+      estimatedTime: '6 hours',
+      order: 2,
+      theoryLink: 'https://helm.sh/docs/intro/using_helm/',
+      documentationLink: 'https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/',
+      youtubeLink: 'https://www.youtube.com/watch?v=X48VuDVv0do',
+      practiceLink: 'https://helm.sh/docs/chart_template_guide/',
+      challenge: 'Lab: package an application as a Helm chart, configure health probes and resource requests, then test a rollout and Horizontal Pod Autoscaler.',
+      theoryNotes: 'Knowledge check: explain how Helm values support environment-specific releases and which metrics an HPA needs to scale a workload.'
     }
 ],
   'devops:6': [
     {
-        "title": "Kubernetes Architecture",
-        "description": "Nodes, Pods, Services, Deployments",
-        "difficulty": "advanced",
-        "estimatedTime": "6 hours",
-        "order": 1,
-        "youtubeLink": "https://www.youtube.com/watch?v=X48VuDVv0do"
+      title: 'AWS Core Services & Cloud Networking',
+      description: 'Build a secure cloud foundation with EC2, S3, IAM, VPC networking, and container services including ECS and EKS.',
+      difficulty: 'intermediate',
+      estimatedTime: '6 hours',
+      order: 1,
+      theoryLink: 'https://docs.aws.amazon.com/whitepapers/latest/aws-overview/introduction.html',
+      documentationLink: 'https://docs.aws.amazon.com/',
+      youtubeLink: 'https://www.youtube.com/watch?v=k1RI5locZE4',
+      practiceLink: 'https://skillbuilder.aws/',
+      challenge: 'Lab: sketch a least-privilege AWS deployment with a VPC, private and public subnets, IAM roles, object storage, and a container runtime.',
+      theoryNotes: 'Knowledge check: match EC2, S3, IAM, VPC, ECS, and EKS to their roles and identify which resources should be private.'
     },
     {
-        "title": "Managing K8s Clusters",
-        "description": "kubectl, scaling, updates",
-        "difficulty": "advanced",
-        "estimatedTime": "5 hours",
-        "order": 2,
-        "youtubeLink": "https://www.youtube.com/watch?v=X48VuDVv0do"
-    }
-],
-  'devops:7': [
-    {
-        "title": "CI/CD Concepts",
-        "description": "Continuous Integration & Deployment",
-        "difficulty": "intermediate",
-        "estimatedTime": "3 hours",
-        "order": 1,
-        "youtubeLink": "https://www.youtube.com/watch?v=j5Zsa_eOXeY"
-    },
-    {
-        "title": "GitHub Actions",
-        "description": "Automating workflows with GitHub",
-        "difficulty": "intermediate",
-        "estimatedTime": "4 hours",
-        "order": 2,
-        "youtubeLink": "https://www.youtube.com/watch?v=RGOj5yH7evk"
-    }
-],
-  'devops:8': [
-    {
-        "title": "Infrastructure as Code",
-        "description": "Introduction to IaC",
-        "difficulty": "intermediate",
-        "estimatedTime": "2 hours",
-        "order": 1,
-        "youtubeLink": "https://www.youtube.com/watch?v=l5k1aiIGfSc"
-    },
-    {
-        "title": "Terraform Basics",
-        "description": "Providers, resources, state",
-        "difficulty": "advanced",
-        "estimatedTime": "5 hours",
-        "order": 2,
-        "youtubeLink": "https://www.youtube.com/watch?v=l5k1aiIGfSc"
-    }
-],
-  'devops:9': [
-    {
-        "title": "Configuration Management",
-        "description": "Ansible architecture, playbooks",
-        "difficulty": "advanced",
-        "estimatedTime": "5 hours",
-        "order": 1,
-        "youtubeLink": "https://www.youtube.com/watch?v=1id6IGB4nPU"
-    }
-],
-  'devops:10': [
-    {
-        "title": "Monitoring with Prometheus",
-        "description": "Metrics, scraping, alerts",
-        "difficulty": "advanced",
-        "estimatedTime": "4 hours",
-        "order": 1,
-        "youtubeLink": "https://www.youtube.com/watch?v=h4Sl21AKiDg"
-    },
-    {
-        "title": "Visualization with Grafana",
-        "description": "Dashboards, data sources",
-        "difficulty": "advanced",
-        "estimatedTime": "3 hours",
-        "order": 2,
-        "youtubeLink": "https://www.youtube.com/watch?v=h4Sl21AKiDg"
-    }
-],
-  'devops:11': [
-    {
-        "title": "AWS Cloud Basics",
-        "description": "EC2, S3, IAM, VPC",
-        "difficulty": "intermediate",
-        "estimatedTime": "6 hours",
-        "order": 1,
-        "youtubeLink": "https://www.youtube.com/watch?v=k1RI5locZE4"
-    }
-],
-  'devops:12': [
-    {
-        "title": "Full CI/CD Pipeline Project",
-        "description": "Deploy a microservices app using Docker, K8s, and Terraform",
-        "difficulty": "advanced",
-        "estimatedTime": "10 hours",
-        "order": 1,
-        "youtubeLink": "https://www.youtube.com/watch?v=3c-iBn73dDE"
+      title: 'Terraform IaC, Observability & Final Deployment',
+      description: 'Provision infrastructure with Terraform providers, resources, variables, and state; monitor services with Prometheus, Grafana, and Datadog.',
+      difficulty: 'advanced',
+      estimatedTime: '8 hours',
+      order: 2,
+      theoryLink: 'https://developer.hashicorp.com/terraform/tutorials',
+      documentationLink: 'https://prometheus.io/docs/introduction/overview/',
+      youtubeLink: 'https://www.youtube.com/watch?v=l5k1aiIGfSc',
+      practiceLink: 'https://grafana.com/tutorials/',
+      challenge: 'Capstone lab: provision a small cloud environment with Terraform, deploy a containerized service, expose key metrics, and build an alerting dashboard.',
+      theoryNotes: 'Knowledge check: explain Terraform state, compare metrics and logs, and identify what a useful service-level dashboard and alert should show.'
     }
 ],
   'open-source:1': [

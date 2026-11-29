@@ -1,0 +1,83 @@
+.roadmap-devops {
+  --primary: #1b8a7a;
+  --primary-light: rgba(27, 138, 122, .12);
+  --bg-card: rgba(255, 255, 255, .75);
+  --bg-sub: rgba(238, 248, 245, .82);
+  --border: rgba(27, 138, 122, .18);
+  --text-main: #173d37;
+  --text-muted: #49645f;
+  --text-light: #627c76;
+}
+
+.roadmap-devops .card {
+  border-color: rgba(255, 255, 255, .9);
+  border-radius: 1.5rem;
+  background: rgba(255, 255, 255, .75);
+  backdrop-filter: blur(24px);
+  box-shadow: 0 14px 36px rgba(27, 138, 122, .08);
+}
+
+.roadmap-devops__summary {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  border: 1px solid rgba(255, 255, 255, .9);
+  border-radius: 1.5rem;
+  background: rgba(255, 255, 255, .75);
+  box-shadow: 0 14px 36px rgba(27, 138, 122, .08);
+  backdrop-filter: blur(24px);
+}
+
+.roadmap-devops__eyebrow {
+  margin: 0 0 .4rem;
+  color: #1b8a7a;
+  font-size: .75rem;
+  font-weight: 900;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.roadmap-devops__summary h1 {
+  margin: 0;
+  color: #173d37;
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  font-weight: 900;
+  letter-spacing: -.04em;
+  line-height: 1.05;
+}
+
+.roadmap-devops__description {
+  max-width: 62ch;
+  margin: .75rem 0 0;
+  color: #49645f;
+  line-height: 1.6;
+}
+
+.roadmap-devops__stats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: .5rem;
+}
+
+.roadmap-devops__stats span {
+  border: 1px solid rgba(27, 138, 122, .18);
+  border-radius: 999px;
+  padding: .5rem .75rem;
+  background: rgba(27, 138, 122, .08);
+  color: #1b6d61;
+  font-size: .75rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .roadmap-devops__summary {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .roadmap-devops__stats { justify-content: flex-start; }
+}

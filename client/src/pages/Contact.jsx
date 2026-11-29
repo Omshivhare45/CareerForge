@@ -6,7 +6,6 @@ import toast from 'react-hot-toast';
 
 const Contact = () => {
   const [formData, setFormData] = useState({ name: '', email: '', subject: '', message: '' });
-  const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [expandedFaq, setExpandedFaq] = useState(null);
 
@@ -26,23 +25,27 @@ const Contact = () => {
       return toast.error("Please fill out all required fields.");
     }
 
-    setIsSubmitting(true);
-    // Simulate submission delay
-    setTimeout(() => {
-      setIsSubmitting(false);
-      setIsSubmitted(true);
-      toast.success("Message sent successfully! 🚀", { id: 'contact-success' });
-    }, 1500);
+    const body = [
+      `Name: ${formData.name.trim()}`,
+      `Reply-to email: ${formData.email.trim()}`,
+      '',
+      formData.message.trim(),
+    ].join('\n');
+    const subject = formData.subject.trim() || 'CareerForge support request';
+    const recipients = 'omshivhare666@gmail.com,whorhythm@gmail.com';
+    window.location.href = `mailto:${recipients}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    setIsSubmitted(true);
+    toast.success('Email draft opened. Send it from your email app to contact us.', { id: 'contact-success' });
   };
 
   const faqs = [
     {
       q: "Is CareerForge really free?",
-      a: "Yes! CareerForge is completely free. You can study DSA roadmaps, complete full-stack web development tracks, compile code, earn vector badges, and interact with the AI Code Guru mentor without any charges."
+      a: "Core learning features are currently available without a fee. If paid features are introduced, their price and terms will be shown before purchase."
     },
     {
       q: "How does the AI Code Guru work?",
-      a: "Our Code Guru is trained to diagnose compilation failures, analyze algorithmic time complexity, and give hints in Hinglish or English. It analyzes your active code sandbox to guide you toward solutions without giving direct answers."
+      a: "Code Guru uses AI to generate coding explanations and suggestions. AI responses can be inaccurate or incomplete, so review and test them. Do not include passwords, API keys, or sensitive personal information in prompts."
     },
     {
       q: "Can I learn if I am a complete beginner?",
@@ -50,7 +53,7 @@ const Contact = () => {
     },
     {
       q: "How do I claim my certificates or badges?",
-      a: "Badges are unlocked dynamically as you progress. Completing roadmaps, maintaining daily streaks, and solving challenges will automatically unlock badges (Common, Uncommon, Rare, Epic, Legendary) in your dashboard profile."
+      a: "CareerForge may award in-platform badges for learning activity. They are progress markers, not accredited qualifications or a guarantee of employment."
     }
   ];
 
@@ -80,7 +83,7 @@ const Contact = () => {
             Contact Support & Teams
           </h1>
           <p className="text-gray-600 text-lg max-w-2xl mx-auto font-semibold leading-relaxed">
-            Have questions, feedback, or custom business inquiries? Drop us a line and our hub support will resolve it.
+            For support, privacy, or account requests, email us directly or use the form to prepare a message in your email app. The form does not send anything until you send the draft.
           </p>
         </div>
 
@@ -93,9 +96,12 @@ const Contact = () => {
                 <FiMail />
               </span>
               <div>
-                <h4 className="font-black text-gray-950 text-base mb-1">Email Recipient</h4>
-                <p className="text-xs text-gray-500 font-bold leading-relaxed mb-2">General inquiries & support:</p>
-                <a href="mailto:support@careerforge.dev" className="text-sm font-extrabold text-[var(--brand-green)] hover:underline">support@careerforge.dev</a>
+                <h4 className="font-black text-gray-950 text-base mb-1">Email us</h4>
+                <p className="text-xs text-gray-500 font-bold leading-relaxed mb-2">General inquiries, privacy, and account requests:</p>
+                <div className="flex flex-col items-start gap-1">
+                  <a href="mailto:omshivhare666@gmail.com" className="text-sm font-extrabold text-[var(--brand-green)] hover:underline break-all">omshivhare666@gmail.com</a>
+                  <a href="mailto:whorhythm@gmail.com" className="text-sm font-extrabold text-[var(--brand-green)] hover:underline break-all">whorhythm@gmail.com</a>
+                </div>
               </div>
             </div>
 
@@ -104,9 +110,9 @@ const Contact = () => {
                 <FiMessageSquare />
               </span>
               <div>
-                <h4 className="font-black text-gray-950 text-base mb-1">Response Guarantee</h4>
+                <h4 className="font-black text-gray-950 text-base mb-1">Response times</h4>
                 <p className="text-xs text-gray-500 font-bold leading-relaxed">
-                  Our team reads and processes every message. We guarantee a response to your inquiries within 24 working hours.
+                  Response times may vary. Please include the relevant lesson or account email, but never send passwords or sign-in codes.
                 </p>
               </div>
             </div>
@@ -116,9 +122,9 @@ const Contact = () => {
                 <FiMapPin />
               </span>
               <div>
-                <h4 className="font-black text-gray-950 text-base mb-1">Location hub</h4>
+                <h4 className="font-black text-gray-950 text-base mb-1">Mailing address</h4>
                 <p className="text-xs text-gray-500 font-bold leading-relaxed">
-                  CareerForge is built by a distributed network of remote software engineers. Our administrative hub coordinates from Bangalore, India.
+                  We currently provide email contact and do not publish a mailing address on this site.
                 </p>
               </div>
             </div>
@@ -131,9 +137,9 @@ const Contact = () => {
                 <div className="text-6xl text-emerald-500 flex justify-center">
                   <FiCheckCircle strokeWidth={1.5} />
                 </div>
-                <h3 className="text-2xl font-black text-gray-900">Thank you, {formData.name}!</h3>
+                <h3 className="text-2xl font-black text-gray-900">Email draft prepared</h3>
                 <p className="text-gray-500 font-bold text-sm max-w-sm mx-auto leading-relaxed">
-                  Your message regarding "{formData.subject}" has been delivered successfully. Check your inbox at <span className="text-gray-900 font-extrabold">{formData.email}</span> for updates soon.
+                  Your email app should open with your message addressed to CareerForge. The message has not been sent or received until you send it from your email app. If no draft opened, email either address listed on this page.
                 </p>
                 <button 
                   onClick={() => {
@@ -202,14 +208,9 @@ const Contact = () => {
 
                 <button 
                   type="submit" 
-                  disabled={isSubmitting}
                   className="w-full bg-[var(--brand-green)] hover:bg-[var(--brand-green-hover)] text-white py-4 rounded-xl text-xs font-black uppercase tracking-wider shadow-[var(--shadow-bubbly)] hover:-translate-y-0.5 transition-transform flex items-center justify-center gap-2 cursor-pointer"
                 >
-                  {isSubmitting ? (
-                    <div className="w-5 h-5 border-3 border-white/30 border-t-white rounded-full animate-spin"></div>
-                  ) : (
-                    <>Send Message <FiSend /></>
-                  )}
+                  <>Prepare Email <FiSend /></>
                 </button>
               </form>
             )}
@@ -253,6 +254,7 @@ const Contact = () => {
           <div className="flex flex-wrap gap-6 text-gray-400 font-bold text-sm">
             <Link to="/about" className="hover:text-white transition-colors">About Us</Link>
             <Link to="/careers" className="hover:text-white transition-colors">Careers</Link>
+            <Link to="/terms" className="hover:text-white transition-colors">Terms of Service</Link>
             <Link to="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link>
             <Link to="/contact" className="hover:text-white transition-colors">Contact</Link>
           </div>

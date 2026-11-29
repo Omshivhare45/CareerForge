@@ -32,9 +32,9 @@ exports.getDomain = async (req, res) => {
     if (!domain) return res.status(404).json({ success: false, message: 'Domain not found' });
     
     const [phases, assessments, badges] = await Promise.all([
-      Phase.find({ domainId: domain._id }).sort('phaseNumber').lean(),
-      Assessment.find({ domainId: domain._id }).sort('order').lean(),
-      Badge.find({ domainId: domain._id }).sort('order').lean(),
+      Phase.find({ domainId: domain._id, isActive: true }).sort('phaseNumber').lean(),
+      Assessment.find({ domainId: domain._id, isActive: true }).sort('order').lean(),
+      Badge.find({ domainId: domain._id, isActive: true }).sort('order').lean(),
     ]);
 
     res.json({ success: true, data: { domain, phases, assessments, badges } });

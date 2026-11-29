@@ -14,22 +14,22 @@ const About = () => {
     {
       icon: <FiTarget className="text-emerald-500 text-2xl" />,
       title: "Action-Oriented Learning",
-      description: "We bypass passive video lecture fatigue. CareerForge is built on sandbox execution, dry runs, and active code compilation."
+      description: "Practice with structured lessons, coding exercises, and code execution with test feedback where available."
     },
     {
       icon: <FiCpu className="text-orange-500 text-2xl" />,
       title: "AI Personalization",
-      description: "Our integrated Code Guru and adaptive seeder engine analyzes your level to design roadmaps fit for your speed."
+      description: "Code Guru can offer explanations and suggestions based on your questions. AI responses can be incomplete or incorrect, so review them carefully."
     },
     {
       icon: <FiUsers className="text-blue-500 text-2xl" />,
-      title: "Community First",
-      description: "Learning is social. Track daily streaks, challenge peers, and share badges that showcase your genuine talent."
+      title: "Progress You Can Follow",
+      description: "An account can save learning progress, completed topics, and platform badges so you can continue where you left off."
     },
     {
       icon: <FiAward className="text-purple-500 text-2xl" />,
-      title: "Verified Credentials",
-      description: "Every learning milestone rewards collectible domain-specific badges structured with distinct vector rarities."
+      title: "Milestones, Not Accreditation",
+      description: "Badges and progress markers recognize activity within CareerForge. They are not accredited qualifications or a guarantee of employment."
     }
   ];
 
@@ -62,7 +62,7 @@ const About = () => {
             </span>
           </h1>
           <p className="text-gray-600 text-lg max-w-2xl mx-auto font-semibold leading-relaxed">
-            CareerForge is an interactive, gamified career acceleration platform designed to transition developers from initiates to tech domain experts.
+            CareerForge is an online learning platform with technology roadmaps, lessons, coding practice, progress tracking, and optional AI-assisted learning tools.
           </p>
         </div>
 
@@ -73,7 +73,7 @@ const About = () => {
             <div>
               <h2 className="text-2xl sm:text-3xl font-black text-gray-900 mb-4">Our Core Mission</h2>
               <p className="text-gray-600 font-semibold leading-relaxed mb-6">
-                Most educational hubs rely on passive listening. We believe that true engineering excellence is forged through practice. We offer curriculum structures based on real-world expectations, instant feedback sandbox execution, and continuous personalized advice.
+                CareerForge helps learners organize their technology studies and practice skills in one place. You can explore learning materials, work through coding exercises, and use available tools to review your progress. The platform is an educational resource; it does not promise a job, interview outcome, or specific learning result.
               </p>
               <div className="flex items-center gap-4 p-4 bg-emerald-50 rounded-2xl border border-emerald-100">
                 <span className="text-3xl">🎯</span>
@@ -93,8 +93,8 @@ const About = () => {
                 <p>{'}'};</p>
               </div>
               <div className="mt-6 border-t border-gray-200 pt-4 flex justify-between items-center text-[10px] font-sans font-bold text-gray-400">
-                <span>VERIFIED ALGORITHM</span>
-                <span className="text-emerald-500">ACTIVE 🟢</span>
+                <span>LEARNING PATH PREVIEW</span>
+                <span className="text-emerald-500">AVAILABLE</span>
               </div>
             </div>
           </div>
@@ -144,6 +144,7 @@ const About = () => {
           <div className="flex flex-wrap gap-6 text-gray-400 font-bold text-sm">
             <Link to="/about" className="hover:text-white transition-colors">About Us</Link>
             <Link to="/careers" className="hover:text-white transition-colors">Careers</Link>
+            <Link to="/terms" className="hover:text-white transition-colors">Terms of Service</Link>
             <Link to="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link>
             <Link to="/contact" className="hover:text-white transition-colors">Contact</Link>
           </div>
