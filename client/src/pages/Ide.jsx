@@ -4,6 +4,7 @@ import {
   FiPlay, FiTrash2, FiRotateCcw, FiCode, FiTerminal,
   FiAlertTriangle, FiSun, FiMoon, FiChevronDown
 } from 'react-icons/fi';
+import profileApi from '../api/axios';
 import toast from 'react-hot-toast';
 import { useAuth } from '../context/AuthContext';
 import CodeEditor from '../components/CodeEditor';
@@ -149,6 +150,21 @@ export const IdeWorkspace = ({ canSave, problem, cases }) => {
     setActiveTab('output');
   };
 
+  const [submitting, setSubmitting] = useState(false);
+  const submitSolution = async () => {
+    if (!canSave) return promptRunSignIn();
+    if (!code.trim()) return toast.error('Write a solution first.');
+    setSubmitting(true);
+    try {
+      await profileApi.post('/progress/sheet-attempt', { problem: problem.id, language: activeLang.label, code });
+      toast.success('Solution submitted.');
+    } catch (error) {
+      toast.error(error.response?.data?.message || 'Could not submit your solution.');
+    } finally {
+      setSubmitting(false);
+    }
+  };
+
   const handleRun = async () => {
     if (!canSave) return promptRunSignIn();
     if (running) return;
@@ -278,6 +294,10 @@ export const IdeWorkspace = ({ canSave, problem, cases }) => {
             )}
           </div>
 
+          {problem && <button type="button" disabled={submitting} onClick={submitSolution}
+            className="rounded-lg bg-green-700 px-3 py-2 text-xs font-bold text-white disabled:opacity-50">
+            {submitting ? 'Submitting...' : 'Submit'}
+          </button>}
           <button
             type="button"
             onClick={() => setEditorTheme((prev) => (prev === 'vs-dark' ? 'light' : 'vs-dark'))}
