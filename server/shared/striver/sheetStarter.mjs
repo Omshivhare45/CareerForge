@@ -64,13 +64,16 @@ function contract(problem, example, legacyNames = false) {
   return { args, name, result, pattern };
 }
 
-export function sheetStarter(problem, lang, example, legacyNames = false) {
-  const {args, name, result} = contract(problem, example, legacyNames);
+export function sheetStarter(problem, lang, example, legacyNames = false, legacyReturn = legacyNames) {
+  const {args, name, result, pattern} = contract(problem, example, legacyNames);
   const names = args.map(a => a.name).join(', ');
   if (lang === 'python') return `def ${name}(${names}):\n    pass\n`;
   if (lang === 'javascript') return `function ${name}(${names}) {\n    // Write your solution here.\n}\n`;
   const params = args.map(a => nativeType(a.type, lang) + ' ' + a.name).join(', ');
   const prefix = lang === 'java' ? 'static ' : '';
+  if (pattern && !legacyReturn) {
+    return `${prefix}void ${name}(${params}) {\n    // Print each row of the pattern here.\n}\n`;
+  }
   const stub = lang === 'java' ? 'throw new UnsupportedOperationException();' : 'return {};';
   return `${prefix}${nativeType(result, lang)} ${name}(${params}) {\n    ${stub}\n}\n`;
 }
@@ -119,13 +122,21 @@ export function sheetProgram(problem, lang, code, input, example) {
   const json = JSON.stringify(values);
   if (lang === 'python') {
     const call = name + '(*json.loads(' + JSON.stringify(json) + '))';
+    if (pattern) return 'import json\n' + code + '\n_pattern_result = ' + call + '\nif _pattern_result is not None:\n    print(_pattern_result)';
     return 'import json\n' + code + '\nprint(' + (pattern ? call : 'json.dumps(' + call + ')') + ')';
   }
   if (lang === 'javascript') {
     const call = name + '(...' + json + ')';
+    if (pattern) return code + '\n{ const result = ' + call + '; if (result != null) console.log(result); }';
     return code + '\nconsole.log(' + (pattern ? call : 'JSON.stringify(' + call + ')') + ');';
   }
   const call = name + '(' + values.map((v,i) => literal(v,args[i].type,lang)).join(', ') + ')';
+  if (pattern) {
+    if (lang === 'java') {
+      return javaSupport + '\n' + code + '\nstatic void run(Runnable print) { print.run(); }\nstatic void run(java.util.function.Supplier<String> solve) { System.out.print(solve.get()); }\npublic static void main(String[] args) { run(() -> ' + call + '); }\n}';
+    }
+    return cppSupport + '\n' + code + '\nvoid runPattern(void (*solve)()) { solve(); }\nvoid runPattern(string (*solve)()) { cout << solve(); }\nint main() { runPattern([]() { return ' + call + '; }); }';
+  }
   const output = pattern || result === 'json' ? call : 'encode(' + call + ')';
   if (lang === 'java') return javaSupport + '\n' + code + '\npublic static void main(String[] args) { System.out.print(' + output + '); }\n}';
   return cppSupport + '\n' + code + '\nint main() { cout << ' + output + '; }';

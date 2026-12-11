@@ -5,7 +5,7 @@ import GlobalLoader from '../components/GlobalLoader';
 import React, { useState, useEffect } from 'react';
 
 import { useParams } from 'react-router-dom';
-import api from '../api/axios';
+import api, { submissionActivityEvent } from '../api/axios';
 import { FiEdit2,  FiStar, FiAward, FiActivity, FiX } from 'react-icons/fi';
 import toast from 'react-hot-toast';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -26,18 +26,38 @@ const ProfileView = ({ username }) => {
   const [selectedBadge, setSelectedBadge] = useState(null);
 
   useEffect(() => {
-    const controller = new AbortController();
+    let controller;
     const params = { timeZone: Intl.DateTimeFormat().resolvedOptions().timeZone };
     if (!username) params.view = 'profile';
     const path = username ? '/progress/public-profile/' + encodeURIComponent(username) : '/progress/dashboard';
-    api.get(path, { params, signal: controller.signal, skipAuth: Boolean(username) }).then(({ data }) => {
-      setData(data.data);
-      setEditForm(profileFields(data.data.user));
-    }).catch(err => {
-      if (!controller.signal.aborted && err.response?.status !== 404) toast.error('Failed to load profile data');
-    }).finally(() => { if (!controller.signal.aborted) setLoading(false); });
-    return () => controller.abort();
+    const load = async () => {
+      controller?.abort();
+      controller = new AbortController();
+      const { signal } = controller;
+      try {
+        const { data } = await api.get(path, { params, signal, skipAuth: Boolean(username) });
+        if (!signal.aborted) setData(data.data);
+      } catch (err) {
+        if (!signal.aborted && err.response?.status !== 404) toast.error('Failed to load profile data');
+      } finally {
+        if (!signal.aborted) setLoading(false);
+      }
+    };
+    const onStorage = event => { if (event.key === submissionActivityEvent) load(); };
+    load();
+    window.addEventListener(submissionActivityEvent, load);
+    window.addEventListener('storage', onStorage);
+    return () => {
+      controller.abort();
+      window.removeEventListener(submissionActivityEvent, load);
+      window.removeEventListener('storage', onStorage);
+    };
   }, [username]);
+
+  const startEditing = () => {
+    setEditForm(profileFields(data.user));
+    setIsEditing(true);
+  };
 
   const handleSaveProfile = async () => {
     try {
@@ -144,7 +164,7 @@ const ProfileView = ({ username }) => {
                 </button>
               </div>
             ) : (
-              !username && <button onClick={() => setIsEditing(true)} className="w-full flex items-center justify-center gap-2 py-2 bg-[var(--bg-sub)] hover:bg-[var(--border)] text-[var(--text-main)] rounded-xl text-xs font-black transition-colors mb-6 border border-[var(--border)]">
+              !username && <button onClick={startEditing} className="w-full flex items-center justify-center gap-2 py-2 bg-[var(--bg-sub)] hover:bg-[var(--border)] text-[var(--text-main)] rounded-xl text-xs font-black transition-colors mb-6 border border-[var(--border)]">
                 <FiEdit2 size={12} /> Edit Profile
               </button>
             )}
@@ -158,7 +178,7 @@ const ProfileView = ({ username }) => {
                 } catch { toast.error('Copy the profile link shown above.'); }
               }}>Copy profile link</button>
             </div>}
-            {!username && !user.username && !isEditing && <button type="button" className="mb-5 text-sm underline" onClick={() => setIsEditing(true)}>Choose a username to share your profile</button>}
+            {!username && !user.username && !isEditing && <button type="button" className="mb-5 text-sm underline" onClick={startEditing}>Choose a username to share your profile</button>}
             <dl className="space-y-4 mb-6 text-sm">
               <div><dt className="font-bold">College</dt><dd className="text-[var(--text-muted)] break-words">{user.profile?.collegeName || (username ? 'Not listed' : 'Add your college')}</dd></div>
               <div><dt className="font-bold">About</dt><dd className="text-[var(--text-muted)] whitespace-pre-wrap break-words">{user.profile?.about || (username ? 'Not listed' : 'Introduce yourself')}</dd></div>

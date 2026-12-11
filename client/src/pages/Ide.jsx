@@ -64,7 +64,8 @@ const readStoredCode = (key, problem, example) => {
     return LANGUAGES.reduce((acc, lang) => {
       const saved = parsed[lang.key];
       const originalStarter = problem && sheetStarter(problem, lang.key, example, true);
-      acc[lang.key] = typeof saved === 'string' && saved !== originalStarter ? saved : defaults[lang.key];
+      const previousStarter = problem?.topic === 'Patterns' && sheetStarter(problem, lang.key, example, false, true);
+      acc[lang.key] = typeof saved === 'string' && saved !== originalStarter && saved !== previousStarter ? saved : defaults[lang.key];
       return acc;
     }, {});
   } catch {
