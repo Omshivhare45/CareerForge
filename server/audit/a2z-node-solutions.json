@@ -1,0 +1,77 @@
+{
+  "fingerprint": "457ab12800f55996e1369182a5feff15b46ed46c77ae3f3f45b62a7cd334fecb",
+  "results": [
+    {
+      "lang": "cpp",
+      "id": "a2z-448",
+      "passed": 9,
+      "required": 9
+    },
+    {
+      "lang": "cpp",
+      "id": "a2z-611",
+      "passed": 7,
+      "required": 7
+    },
+    {
+      "lang": "cpp",
+      "id": "a2z-621",
+      "passed": 8,
+      "required": 8
+    },
+    {
+      "lang": "cpp",
+      "id": "a2z-622",
+      "passed": 11,
+      "required": 11
+    },
+    {
+      "lang": "java",
+      "id": "a2z-448",
+      "passed": 9,
+      "required": 9
+    },
+    {
+      "lang": "java",
+      "id": "a2z-611",
+      "passed": 7,
+      "required": 7
+    },
+    {
+      "lang": "java",
+      "id": "a2z-621",
+      "passed": 8,
+      "required": 8
+    },
+    {
+      "lang": "java",
+      "id": "a2z-622",
+      "passed": 11,
+      "required": 11
+    },
+    {
+      "lang": "python",
+      "id": "a2z-448",
+      "passed": 9,
+      "required": 9
+    },
+    {
+      "lang": "python",
+      "id": "a2z-611",
+      "passed": 7,
+      "required": 7
+    },
+    {
+      "lang": "python",
+      "id": "a2z-621",
+      "passed": 8,
+      "required": 8
+    },
+    {
+      "lang": "python",
+      "id": "a2z-622",
+      "passed": 11,
+      "required": 11
+    }
+  ]
+}

@@ -156,6 +156,7 @@ const serializeProblem = (problem, { isAdmin = false, statusMap } = {}) => {
   }
 
   if (!isAdmin) {
+    if(data.visibleTestCases) data.visibleTestCases=require('../services/standaloneSuites').publicRows(data);
     delete data.hiddenTestCases;
   }
 

@@ -10,7 +10,11 @@ const encode = text => Buffer.from(text).toString('base64');
 function decode(text) {
   if (text == null) return '';
   if (typeof text !== 'string' || !/^[A-Za-z0-9+/=\s]*$/.test(text)) throw unavailable();
-  return Buffer.from(text, 'base64').toString('utf8');
+  const raw = text.replace(/\s/g,'');
+  const bytes = Buffer.from(raw,'base64');
+  const normalized = bytes.toString('base64');
+  if (raw !== normalized && raw !== normalized.replace(/=+$/, '')) throw unavailable();
+  return bytes.toString('utf8');
 }
 
 function metrics(data) {
@@ -74,10 +78,10 @@ function createProvider({ key = process.env.ONLINECOMPILER_API_KEY?.trim(), http
     if (tasks[0].native) {
       const data = await request('/run-tests/', {
         compiler: mapping.compiler, code: tasks[0].source, time_limit: tasks[0].timeLimit ?? defaultTimeSeconds, checker: 'trim',
-        memory_limit: tasks[0].memoryLimit ?? nativeMemoryMB, stop_on_failure: false,
+        memory_limit: tasks[0].memoryLimit ?? nativeMemoryMB, stop_on_failure: tasks.length===1,
         tests: tasks.map(t => ({ input: t.input, expected_output: t.expected, hidden: t.hidden }))
       });
-      if (!Array.isArray(data.tests) || data.total !== tasks.length || !native.has(data.verdict)) throw unavailable();
+      if (!Array.isArray(data.tests) || data.tests.length>tasks.length || data.total !== tasks.length || !native.has(data.verdict)) throw unavailable();
       const rows = [];
       for (const [i, task] of tasks.entries()) {
         const row = data.tests[i];
@@ -89,6 +93,8 @@ function createProvider({ key = process.env.ONLINECOMPILER_API_KEY?.trim(), http
         });
         if (verdict === 'CE') break;
       }
+      if (tasks.length===1 && (rows[0].verdict!==native.get(data.verdict) ||
+        data.passed!==(rows[0].verdict==='AC'?1:0))) throw unavailable();
       if (rows.every(r => r.verdict === 'AC') && (data.verdict !== 'accepted' || data.passed !== tasks.length)) throw unavailable();
       return rows;
     }
@@ -99,6 +105,8 @@ function createProvider({ key = process.env.ONLINECOMPILER_API_KEY?.trim(), http
       ...(task.memoryLimit && { memory_limit: task.memoryLimit * 1024 }),
       cpu_time_limit: task.timeLimit ?? defaultTimeSeconds, wall_time_limit: (task.timeLimit ?? defaultTimeSeconds) + 3
     });
+    if (!Number.isInteger(data.status?.id)) throw unavailable();
+    if(data.status?.id===3 && task.expected!=null && typeof data.stdout!=='string')throw unavailable();
     const verdict = compatible({ ...data, message: decode(data.message) });
     if (['IE', 'Queued', 'Processing'].includes(verdict)) throw unavailable();
     return [{ verdict, stdout: decode(data.stdout), stderr: decode(data.stderr),

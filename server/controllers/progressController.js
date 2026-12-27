@@ -175,14 +175,23 @@ exports.startTopic = async (req, res) => {
 
 // @desc    Mark topic as completed
 // @route   POST /api/progress/complete-topic
+// Lesson endpoints must never act as alternate sheet submission routes.
+function lessonOnly(body) {
+  return typeof body.topicId === 'string' && /^[0-9a-f]{24}$/.test(body.topicId) &&
+    !['executionId', 'problem', 'problemId', 'sheetId', 'verdict'].some(k => Object.hasOwn(body,k));
+}
+
 exports.completeTopic = async (req, res) => {
   try {
+    if (!lessonOnly(req.body)) return res.status(400).json({ success:false, message:'Invalid lesson.' });
     const { topicId, studyTimeMinutes, notes, difficultyFeedback, confidenceLevel, revisionNeeded } = req.body;
     const user = await User.findById(req.user._id).populate('activeDomain');
     if (!user.activeDomain) {
       return res.status(400).json({ success: false, message: 'No active domain selected' });
     }
 
+    if (!await Topic.exists({ _id:topicId, domainId:user.activeDomain._id, isActive:true }))
+      return res.status(400).json({ success:false, message:'Invalid lesson.' });
     const key = getProgressKey(user.activeDomain.slug);
     const domainProgress = getSafeDomainProgress(user, key);
 
@@ -543,12 +552,18 @@ exports.addStudyTime = async (req, res) => {
 // @route   POST /api/progress/submit-code
 exports.submitCode = async (req, res) => {
   try {
-    const { topicId, code, language, status, passedCount, totalCount, runtime } = req.body;
+    // This legacy endpoint is an archive, never an official judge.
+    const { topicId, code, language } = req.body;
+    if(!lessonOnly(req.body)||typeof code!=='string'||!code.trim()||
+        Buffer.byteLength(code)>100000||typeof language!=='string')
+      return res.status(400).json({success:false,message:'Invalid archive request.'});
     const user = await User.findById(req.user._id).populate('activeDomain');
     if (!user.activeDomain) {
       return res.status(400).json({ success: false, message: 'No active domain selected' });
     }
 
+    if (!await Topic.exists({ _id:topicId, domainId:user.activeDomain._id, isActive:true }))
+      return res.status(400).json({ success:false, message:'Invalid lesson.' });
     const key = getProgressKey(user.activeDomain.slug);
     const domainProgress = getSafeDomainProgress(user, key);
 
@@ -560,10 +575,7 @@ exports.submitCode = async (req, res) => {
       topicId,
       code,
       language,
-      status,
-      passedCount,
-      totalCount,
-      runtime: Number.isFinite(runtime) ? runtime : undefined,
+      status:'Pending', passedCount:0, totalCount:0,
       submittedAt: new Date()
     };
 
@@ -575,7 +587,7 @@ exports.submitCode = async (req, res) => {
 
     user.markModified(`domainsProgress.${key}`);
     await user.save();
-    res.json({ success: true, message: status === 'Accepted' ? 'Expedition Mastered!' : 'Keep refining your code!', data: newSubmission });
+    res.json({ success: true, message:'Code archived without a verified verdict.', data: newSubmission });
   } catch (error) {
     res.status(500).json({ success: false, message: error.message });
   }

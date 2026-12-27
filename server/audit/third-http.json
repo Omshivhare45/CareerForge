@@ -1,0 +1,82 @@
+[
+  {
+    "phase": "before",
+    "variant": "last",
+    "action": "run",
+    "verdict": "AC",
+    "passed": 2,
+    "total": 2,
+    "skipped": 0,
+    "dailyRewards": 0
+  },
+  {
+    "phase": "before",
+    "variant": "last",
+    "action": "submit",
+    "verdict": "AC",
+    "passed": 4,
+    "total": 4,
+    "skipped": 0,
+    "dailyRewards": 1
+  },
+  {
+    "phase": "before",
+    "variant": "correct",
+    "action": "run",
+    "verdict": "AC",
+    "passed": 2,
+    "total": 2,
+    "skipped": 0,
+    "dailyRewards": 0
+  },
+  {
+    "phase": "before",
+    "variant": "correct",
+    "action": "submit",
+    "verdict": "AC",
+    "passed": 4,
+    "total": 4,
+    "skipped": 0,
+    "dailyRewards": 1
+  },
+  {
+    "phase": "after",
+    "variant": "last",
+    "action": "run",
+    "verdict": "WA",
+    "passed": 2,
+    "total": 3,
+    "skipped": 0,
+    "dailyRewards": 0
+  },
+  {
+    "phase": "after",
+    "variant": "last",
+    "action": "submit",
+    "verdict": "WA",
+    "passed": 2,
+    "total": 10,
+    "skipped": 7,
+    "dailyRewards": 0
+  },
+  {
+    "phase": "after",
+    "variant": "correct",
+    "action": "run",
+    "verdict": "AC",
+    "passed": 3,
+    "total": 3,
+    "skipped": 0,
+    "dailyRewards": 0
+  },
+  {
+    "phase": "after",
+    "variant": "correct",
+    "action": "submit",
+    "verdict": "AC",
+    "passed": 10,
+    "total": 10,
+    "skipped": 0,
+    "dailyRewards": 1
+  }
+]

@@ -41,8 +41,19 @@ function adaptMethod(spec, lang, code, input) {
   });
   const receiver = {cpp:'Solution().',java:'new Solution().',python:'Solution().',javascript:''}[lang];
   const call = receiver + method + '(' + args.join(', ') + ')';
-  const output = inplace ? args[0] : call;
-  if (inplace) lines.push(call + ';');
+  // Heapify permits in-place mutation. Preserve previously saved return-array methods.
+  const heap = method === 'heapifyAlgorithm';
+  const voidHeap = heap && /\bvoid\s+heapifyAlgorithm\s*\(/.test(code) && ['cpp','java'].includes(lang);
+  let output = inplace || voidHeap ? args[0] : call;
+  if (inplace || voidHeap) lines.push(call + ';');
+  if(heap && lang==='python'){
+    lines.push('cfResult = '+call);
+    output='values if cfResult is None else cfResult';
+  }
+  if(heap && lang==='javascript'){
+    lines.push('const cfResult = '+call+';');
+    output='cfResult === undefined ? values : cfResult';
+  }
   if (start.trim() === 'void') lines.push(call + ';');
   else lines.push('return ' + output + ';');
   const signature = name + '(' + original.join(', ') + ')';

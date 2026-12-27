@@ -25,7 +25,9 @@ async function reply(req, res, job, wait) {
   }
   if (res.destroyed) return;
   if (!job) throw new ExecutionError(404, 'Execution not found.');
-  if (job.failure) throw new ExecutionError(job.failure.status, job.failure.message);
+  if (job.failure) return res.status(job.failure.status).json({
+    success: false, message: unavailable().message, verdict: 'IE', ...job.failure.counts
+  });
   if (job.state === 'done') {
     const status = ['solved','attempted'].includes(job.response.status) && job.kind === 'sheet' ? 201 : 200;
     return res.status(status).json(job.response);

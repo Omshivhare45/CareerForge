@@ -94,6 +94,9 @@ exports.createSubmission = async (req, res) => {
       return res.status(404).json({ success: false, message: 'Problem not found' });
     }
 
+    if (problem.problemType === 'Coding') {
+      return res.status(400).json({ success:false, message:'Use the official code judge for coding problems.' });
+    }
     const submission = await Submission.create({
       user: req.user._id,
       problem: problem._id,

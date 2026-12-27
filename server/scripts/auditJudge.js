@@ -1,18 +1,18 @@
 ﻿const fs = require('node:fs');
 const path = require('node:path');
-const {pathToFileURL} = require('node:url');
-const {problems} = require('../shared/striver/striverA2z.json');
-const contest = require('../shared/striver/contest.json');
+const {problems} = require('./localAudit/inventory');
 const fixtures = require('../shared/striver/striverCases.json');
 const {families,generated} = require('../services/judgeFixtures');
 const {sheetTasks} = require('../services/sheetJudge');
 const {languages} = require('../services/execution/languageMapping');
-const {publicProblem} = require('../services/problemDriver');
 const client = path.resolve(__dirname,'../../client');
 const manifest = path.join(__dirname,'judge-manifest.json');
 const runs = fs.existsSync(manifest) ? JSON.parse(fs.readFileSync(manifest)) : {};
-const { probes, fingerprintFor } = require('./validateJudge');
+// The offline mode must never initialize the live probe or database modules.
+const local = process.argv.includes('--local');
+const { probes, fingerprintFor } = local ? {probes:[]} : require('./validateJudge');
 const evidence = [];
+
 const rows = [];
 const plain = html => (html || '').replaceAll('<sup>','^').replace(/<[^>]*>/g,' ').replaceAll('&lt;','<').replaceAll('&gt;','>').replaceAll('&nbsp;',' ').replace(/\s+/g,' ').trim();
 
@@ -43,7 +43,7 @@ async function sheetAudit(){
     const statement=require(path.join(client,'src/features/dsa/utils/statements',step+'.json'))[id] || {};
     const tests=fixtures[id] || [];
     const row=record(id,title,'Striver A2Z',{...statement,difficulty},tests);
-    if(contest.problems.includes(id)) row.collections.push(contest.title);
+
     row.statement=plain(statement.description);
     row.exampleCount=statement.examples?.length??0;
     if(!statement.description || !row.exampleCount) row.issues.push('Incomplete statement');
@@ -84,6 +84,21 @@ async function sheetAudit(){
         const tasks=await sheetTasks(id,language,spec.starter,false,'function');
         const visible=await sheetTasks(id,language,spec.starter,true,'function');
         const hidden=tasks.filter(t=>t.hidden);
+        if(language==='JavaScript'){
+          const seen=new Map();
+          row.hiddenDuplicates=0;
+          row.conflicts=0;
+          for(const task of tasks){
+            const key=JSON.stringify([task.source,task.input]);
+            if(task.hidden && seen.has(key)){
+              row.hiddenDuplicates++;
+              if(seen.get(key)!==task.expected)row.conflicts++;
+            }
+            seen.set(key,task.expected);
+          }
+          if(row.hiddenDuplicates)row.issues.push('Repeated private driver input');
+          if(row.conflicts)row.issues.push('Conflicting expected outputs');
+        }
         if(visible.length!==tests.length || tasks.length!==visible.length+hidden.length ||
            visible.some((t,i)=>t.hidden || t.expected!==tests[i].expected ||
              tasks[i].hidden || tasks[i].source!==t.source || tasks[i].expected!==t.expected)){
@@ -128,58 +143,8 @@ async function sheetAudit(){
   }
 }
 
-async function lessons(){
-  const {createServer}=await import(pathToFileURL(path.join(client,'node_modules/vite/dist/node/index.js')));
-  const vite=await createServer({root:client,configFile:false,server:{middlewareMode:true,hmr:false},optimizeDeps:{noDiscovery:true}});
-  try{
-    const d=await vite.ssrLoadModule('/src/utils/dsaContent.js');
-    const catalog=d.getDsaLanguageContent('',undefined,undefined,false,'','default',true);
-    for(const [topic,levels] of Object.entries(catalog)) for(const [level,q] of Object.entries(levels)){
-      record(topic+'-'+level,q.title,'DSA lessons / Love Babbar',{...q,difficulty:level},q.testCases);
-    }
-    const ids=new Set();
-    for(const file of fs.readdirSync(path.join(client,'src/utils')).filter(x=>x.endsWith('Content.js') && !x.startsWith('webDev'))){
-      const source=fs.readFileSync(path.join(client,'src/utils',file),'utf8');
-      for(const match of source.matchAll(/^\s*['"]?([a-z_]*cp\d+)['"]?\s*:\s*\{/gmi)) ids.add(match[1]);
-    }
-    for(const id of ids){
-      if (/^(html|css)_/.test(id)) continue;
-      const q=d.getCheckpointContent(id);
-      if(!q) {record(id,id,'Unresolved checkpoint',{});continue;}
-      if(q.sheetId){rows.find(row=>row.id===q.sheetId).collections.push('Checkpoint '+id);continue;}
-      const row=record(id,q.title,'DSA checkpoints',q,q.testCases);
-      if(!q.functionName) row.issues.push('Video or assessment without a judged function');
-    }
-    for(const [file,key] of [['zeroToCodingQuestions','zeroToCodingQuestions'],['zeroToCodingMonacoQuestions','zeroToCodingMonacoLevels']]){
-      const module=await vite.ssrLoadModule('/src/utils/'+file+'.js');
-      for(const q of module[key]) record(file+'-'+q.id,q.title,file,q,q.testCases);
-    }
-  }finally{await vite.close();}
-}
-
-async function database(){
-  const mongoose=require('mongoose');
-  require('dotenv').config({path:path.resolve(__dirname,'../.env'),quiet:true});
-  await mongoose.connect(process.env.MONGODB_URI||process.env.MONGO_URI,{autoIndex:false,autoCreate:false,serverSelectionTimeoutMS:5000});
-  try{
-    for(const doc of await mongoose.connection.collection('problems').find({problemType:'Coding'}).toArray()){
-      const p=publicProblem(doc);
-      const row=record(String(p._id),p.title,'MongoDB',p,p.visibleTestCases,p.hiddenTestCases.length);
-      if(p.isPublished) row.collections.push('POTD eligible');
-      if(p.contract?.name==='maxSubArray'){ row.hiddenCount++; row.largestStressElements=100000; }
-      row.timeSeconds=p.timeLimitSeconds??2;
-      row.memoryMB=p.memoryLimitMB??512;
-      row.comparison='trim';
-      row.contract=p.contract;
-      row.status='Partially Verified';
-    }
-  } finally {await mongoose.disconnect();}
-}
-
 async function main(){
   await sheetAudit();
-  await lessons();
-  await database();
   const summary={publicSuitesCrossChecked:rows.filter(r=>r.referenceChecked).length,records:rows.length,repairs:rows.filter(r=>r.fixes.length).length,withoutHidden:rows.filter(r=>!r.hiddenCount).length};
   summary.publicComparisonChecks=rows.reduce((sum,r)=>sum+(r.comparisonChecks||0),0);
   summary.liveProbes=evidence.length;
@@ -190,8 +155,8 @@ async function main(){
   const dir=path.join(__dirname,'../audit');
   fs.mkdirSync(dir,{recursive:true});
   fs.writeFileSync(path.join(dir,'judge.json'),JSON.stringify({summary,rows},null,2));
-  const lines=['# CareerForge judge audit','',...Object.entries(summary).map(([key,n])=>'- '+key+' — '+n),'',
-    'Records are keyed by source identity. Mapped checkpoints and contest entries share sheet IDs. Cross-source duplicates and video-only records require manual review. Partial means structural checks only unless live evidence is listed. Null means unknown. Edge tags describe public inputs. Sheet memory limits refer to native stress cases.','',
+  const lines=['# CareerForge Striver A2Z judge audit','',...Object.entries(summary).map(([key,n])=>'- '+key+' — '+n),'',
+    'Each record is a canonical Striver A2Z ID. Existing probe evidence is historical. Partial means structural checks only unless live evidence is listed. Null means unknown. Edge tags describe public inputs. Sheet memory limits refer to native stress cases.','',
     '## Queue evidence','','OnlineCompiler with isolated queue storage. Visible figures are submission response fields. Elapsed milliseconds include queue and network overhead. Private timings and peak memory are unavailable here. A matching plan fingerprint allows a recorded run to be reused. Provider changes require fresh runs.','',
     '| Probe | Verdict | Passed | Visible runtime | Visible memory | Elapsed ms |','|---|---|---|---|---|---|',...evidence,'',
     'Quick Sorting and Heap Sort use four 100,000-element cases. The compact transport uses only 26 distinct values. This limits pivot diversity. A passing last-pivot implementation does not establish a worst-case bound.','',
@@ -201,4 +166,13 @@ async function main(){
   fs.writeFileSync(path.join(dir,'judge.md'),lines.join('\n')+'\n');
   console.log(summary);
 }
-main().catch(e=>{console.error('Inventory failed',e.name,e.code);process.exitCode=1;});
+async function inventory(){
+  await sheetAudit();
+  return rows.filter(row=>row.publicCount || row.id.startsWith('a2z-')).map(row=>({
+    id:row.id,title:row.title,collections:row.collections,publicCount:row.publicCount,hiddenCount:row.hiddenCount,
+    hiddenDuplicates:row.hiddenDuplicates||0,conflicts:row.conflicts||0,
+    issues:row.issues.filter(s=>!['No native stress suite','Public answers need independent verification'].includes(s))
+  }));
+}
+const run = local ? require('./localAudit').main(process.argv.slice(2).filter(arg=>arg!=='--local'),inventory) : main();
+run.catch(e=>{console.error('Inventory failed',e.name,e.code);process.exitCode=1;});

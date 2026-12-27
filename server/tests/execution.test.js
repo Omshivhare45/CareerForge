@@ -93,7 +93,7 @@ test('correct and incorrect sheet submissions, including a private regression', 
   const spec = {kind:'sheet',problem:'a2z-42'};
   const tasks = await sheetTasks(spec.problem,'JavaScript','function solveMaximumConsecutiveOnes(){}',false);
   const visible = await sheetTasks(spec.problem,'JavaScript','code',true);
-  assert.equal(tasks.length,visible.length+1);
+  assert.equal(tasks.length,visible.length+1+require('../services/sheetSuites').active.get(spec.problem).length);
   const results = await Promise.all(tasks.map(t=>evaluate(spec,t,{verdict:'AC',stdout:t.expected})));
   assert.equal(summarize({spec,tasks,results}).status,'solved');
   results[results.length-1] = await evaluate(spec,tasks.at(-1),{verdict:'AC',stdout:'secret'});
@@ -149,4 +149,15 @@ test('Merge Sorting official suite adds deterministic private arrays up to one m
     for (const byte of sorted) counts[byte-65]++;
     assert.equal(task.expected,counts.join(','));
   }
+});
+
+test('provider rejects malformed status, truncated encoding and contradictory native counts', async () => {
+  const t={source:'',input:'',expected:'x',hidden:true};
+  for(const raw of [{status:{id:'3'},stdout:'eA=='},{status:{id:3},stdout:'eA===='},{status:{id:3}}])
+    await assert.rejects(mockProvider(()=>raw).execute('JavaScript',[t]));
+  for (const raw of [
+    {verdict:'accepted',passed:0,total:1,tests:[{hidden:true,verdict:'accepted'}]},
+    {verdict:'accepted',passed:1,total:1,tests:[]},
+    {verdict:'accepted',passed:1,total:1,tests:[{hidden:false,verdict:'accepted'}]}
+  ]) await assert.rejects(mockProvider(()=>raw).execute('JavaScript',[{...t,native:true}]));
 });

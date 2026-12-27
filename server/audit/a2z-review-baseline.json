@@ -1,0 +1,3578 @@
+[
+  {
+    "id": "a2z-42",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 3,
+    "issues": []
+  },
+  {
+    "id": "a2z-29",
+    "originalPublic": 6,
+    "originalHidden": 2,
+    "existingPublic": 6,
+    "existingHidden": 4,
+    "issues": []
+  },
+  {
+    "id": "a2z-93",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-94",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-161",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-600",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-73",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-74",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-76",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-79",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-66",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-67",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-541",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-930",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-926",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-923",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-924",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-988",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-965",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-959",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-288",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-289",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-291",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-290",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-301",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-302",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-305",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-636",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-401",
+    "originalPublic": 5,
+    "originalHidden": 1,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-412",
+    "originalPublic": 5,
+    "originalHidden": 1,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-416",
+    "originalPublic": 5,
+    "originalHidden": 1,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-417",
+    "originalPublic": 5,
+    "originalHidden": 1,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-418",
+    "originalPublic": 5,
+    "originalHidden": 1,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-419",
+    "originalPublic": 5,
+    "originalHidden": 1,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-420",
+    "originalPublic": 5,
+    "originalHidden": 1,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-421",
+    "originalPublic": 5,
+    "originalHidden": 1,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-422",
+    "originalPublic": 5,
+    "originalHidden": 1,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-402",
+    "originalPublic": 5,
+    "originalHidden": 1,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-403",
+    "originalPublic": 5,
+    "originalHidden": 1,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-404",
+    "originalPublic": 5,
+    "originalHidden": 1,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-405",
+    "originalPublic": 5,
+    "originalHidden": 1,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-406",
+    "originalPublic": 5,
+    "originalHidden": 1,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-407",
+    "originalPublic": 5,
+    "originalHidden": 1,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-408",
+    "originalPublic": 5,
+    "originalHidden": 1,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-409",
+    "originalPublic": 5,
+    "originalHidden": 1,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-410",
+    "originalPublic": 5,
+    "originalHidden": 1,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-411",
+    "originalPublic": 5,
+    "originalHidden": 1,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-413",
+    "originalPublic": 5,
+    "originalHidden": 1,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-414",
+    "originalPublic": 5,
+    "originalHidden": 1,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-415",
+    "originalPublic": 5,
+    "originalHidden": 1,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-367",
+    "originalPublic": 7,
+    "originalHidden": 1,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-368",
+    "originalPublic": 7,
+    "originalHidden": 1,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-376",
+    "originalPublic": 7,
+    "originalHidden": 1,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-374",
+    "originalPublic": 7,
+    "originalHidden": 2,
+    "existingPublic": 7,
+    "existingHidden": 2,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-375",
+    "originalPublic": 7,
+    "originalHidden": 1,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-371",
+    "originalPublic": 5,
+    "originalHidden": 1,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-366",
+    "originalPublic": 7,
+    "originalHidden": 1,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-364",
+    "originalPublic": 7,
+    "originalHidden": 1,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-365",
+    "originalPublic": 7,
+    "originalHidden": 2,
+    "existingPublic": 7,
+    "existingHidden": 2,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-369",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-372",
+    "originalPublic": 7,
+    "originalHidden": 2,
+    "existingPublic": 7,
+    "existingHidden": 2,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-373",
+    "originalPublic": 7,
+    "originalHidden": 1,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-370",
+    "originalPublic": 6,
+    "originalHidden": 2,
+    "existingPublic": 6,
+    "existingHidden": 2,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-343",
+    "originalPublic": 7,
+    "originalHidden": 1,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-341",
+    "originalPublic": 7,
+    "originalHidden": 1,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-340",
+    "originalPublic": 7,
+    "originalHidden": 1,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-342",
+    "originalPublic": 7,
+    "originalHidden": 1,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-344",
+    "originalPublic": 7,
+    "originalHidden": 2,
+    "existingPublic": 7,
+    "existingHidden": 2,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-345",
+    "originalPublic": 7,
+    "originalHidden": 2,
+    "existingPublic": 7,
+    "existingHidden": 2,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-346",
+    "originalPublic": 7,
+    "originalHidden": 2,
+    "existingPublic": 7,
+    "existingHidden": 2,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-397",
+    "originalPublic": 8,
+    "originalHidden": 1,
+    "existingPublic": 8,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-396",
+    "originalPublic": 8,
+    "originalHidden": 2,
+    "existingPublic": 8,
+    "existingHidden": 2,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-394",
+    "originalPublic": 7,
+    "originalHidden": 2,
+    "existingPublic": 7,
+    "existingHidden": 2,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-395",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-393",
+    "originalPublic": 6,
+    "originalHidden": 2,
+    "existingPublic": 6,
+    "existingHidden": 2,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-398",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-400",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 3,
+    "issues": []
+  },
+  {
+    "id": "a2z-399",
+    "originalPublic": 8,
+    "originalHidden": 1,
+    "existingPublic": 8,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-386",
+    "originalPublic": 5,
+    "originalHidden": 1,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-380",
+    "originalPublic": 5,
+    "originalHidden": 2,
+    "existingPublic": 5,
+    "existingHidden": 2,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-384",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-383",
+    "originalPublic": 8,
+    "originalHidden": 1,
+    "existingPublic": 8,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-378",
+    "originalPublic": 8,
+    "originalHidden": 2,
+    "existingPublic": 8,
+    "existingHidden": 2,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-377",
+    "originalPublic": 7,
+    "originalHidden": 2,
+    "existingPublic": 7,
+    "existingHidden": 2,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-382",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-379",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-385",
+    "originalPublic": 7,
+    "originalHidden": 1,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-381",
+    "originalPublic": 7,
+    "originalHidden": 2,
+    "existingPublic": 7,
+    "existingHidden": 2,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-947",
+    "originalPublic": 8,
+    "originalHidden": 2,
+    "existingPublic": 8,
+    "existingHidden": 2,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-943",
+    "originalPublic": 8,
+    "originalHidden": 2,
+    "existingPublic": 8,
+    "existingHidden": 2,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-944",
+    "originalPublic": 8,
+    "originalHidden": 2,
+    "existingPublic": 8,
+    "existingHidden": 2,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-945",
+    "originalPublic": 8,
+    "originalHidden": 5,
+    "existingPublic": 8,
+    "existingHidden": 5,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-946",
+    "originalPublic": 8,
+    "originalHidden": 4,
+    "existingPublic": 8,
+    "existingHidden": 4,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-41",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-38",
+    "originalPublic": 6,
+    "originalHidden": 2,
+    "existingPublic": 6,
+    "existingHidden": 2,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-43",
+    "originalPublic": 6,
+    "originalHidden": 2,
+    "existingPublic": 6,
+    "existingHidden": 2,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-40",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-39",
+    "originalPublic": 5,
+    "originalHidden": 1,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-46",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-47",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-44",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-48",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-45",
+    "originalPublic": 7,
+    "originalHidden": 1,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-22",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-30",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-34",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-33",
+    "originalPublic": 6,
+    "originalHidden": 2,
+    "existingPublic": 6,
+    "existingHidden": 2,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-813",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-812",
+    "originalPublic": 6,
+    "originalHidden": 2,
+    "existingPublic": 6,
+    "existingHidden": 2,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-32",
+    "originalPublic": 5,
+    "originalHidden": 2,
+    "existingPublic": 5,
+    "existingHidden": 2,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-35",
+    "originalPublic": 5,
+    "originalHidden": 1,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-911",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-37",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-27",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-28",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-36",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-31",
+    "originalPublic": 5,
+    "originalHidden": 2,
+    "existingPublic": 5,
+    "existingHidden": 2,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-23",
+    "originalPublic": 6,
+    "originalHidden": 2,
+    "existingPublic": 6,
+    "existingHidden": 2,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-21",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-20",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-26",
+    "originalPublic": 9,
+    "originalHidden": 1,
+    "existingPublic": 9,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-24",
+    "originalPublic": 6,
+    "originalHidden": 2,
+    "existingPublic": 6,
+    "existingHidden": 2,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-25",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-563",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-564",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-605",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-561",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-562",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-81",
+    "originalPublic": 10,
+    "originalHidden": 1,
+    "existingPublic": 10,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-80",
+    "originalPublic": 10,
+    "originalHidden": 1,
+    "existingPublic": 10,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-82",
+    "originalPublic": 10,
+    "originalHidden": 1,
+    "existingPublic": 10,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-89",
+    "originalPublic": 10,
+    "originalHidden": 1,
+    "existingPublic": 10,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-86",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-85",
+    "originalPublic": 11,
+    "originalHidden": 1,
+    "existingPublic": 11,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-87",
+    "originalPublic": 10,
+    "originalHidden": 2,
+    "existingPublic": 10,
+    "existingHidden": 2,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-88",
+    "originalPublic": 12,
+    "originalHidden": 1,
+    "existingPublic": 12,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-83",
+    "originalPublic": 7,
+    "originalHidden": 1,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-84",
+    "originalPublic": 7,
+    "originalHidden": 1,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-90",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-92",
+    "originalPublic": 7,
+    "originalHidden": 2,
+    "existingPublic": 7,
+    "existingHidden": 2,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-91",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-95",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-805",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-75",
+    "originalPublic": 6,
+    "originalHidden": 2,
+    "existingPublic": 6,
+    "existingHidden": 2,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-77",
+    "originalPublic": 8,
+    "originalHidden": 1,
+    "existingPublic": 8,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-78",
+    "originalPublic": 6,
+    "originalHidden": 2,
+    "existingPublic": 6,
+    "existingHidden": 2,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-69",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-68",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-65",
+    "originalPublic": 6,
+    "originalHidden": 2,
+    "existingPublic": 6,
+    "existingHidden": 2,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-877",
+    "originalPublic": 8,
+    "originalHidden": 0,
+    "existingPublic": 8,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-876",
+    "originalPublic": 5,
+    "originalHidden": 1,
+    "existingPublic": 5,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-878",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-879",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-880",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-864",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-865",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-867",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-868",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-866",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-875",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-871",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-874",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-870",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-872",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-869",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-873",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-624",
+    "originalPublic": 8,
+    "originalHidden": 1,
+    "existingPublic": 8,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-352",
+    "originalPublic": 7,
+    "originalHidden": 1,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-354",
+    "originalPublic": 7,
+    "originalHidden": 1,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-353",
+    "originalPublic": 9,
+    "originalHidden": 1,
+    "existingPublic": 9,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-351",
+    "originalPublic": 8,
+    "originalHidden": 1,
+    "existingPublic": 8,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-356",
+    "originalPublic": 8,
+    "originalHidden": 1,
+    "existingPublic": 8,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-358",
+    "originalPublic": 8,
+    "originalHidden": 1,
+    "existingPublic": 8,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-357",
+    "originalPublic": 11,
+    "originalHidden": 1,
+    "existingPublic": 11,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-359",
+    "originalPublic": 8,
+    "originalHidden": 0,
+    "existingPublic": 8,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-347",
+    "originalPublic": 8,
+    "originalHidden": 1,
+    "existingPublic": 8,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-350",
+    "originalPublic": 7,
+    "originalHidden": 1,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-349",
+    "originalPublic": 9,
+    "originalHidden": 1,
+    "existingPublic": 9,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-363",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-361",
+    "originalPublic": 7,
+    "originalHidden": 1,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-362",
+    "originalPublic": 7,
+    "originalHidden": 1,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-360",
+    "originalPublic": 9,
+    "originalHidden": 1,
+    "existingPublic": 9,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-355",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-625",
+    "originalPublic": 8,
+    "originalHidden": 0,
+    "existingPublic": 8,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-628",
+    "originalPublic": 8,
+    "originalHidden": 1,
+    "existingPublic": 8,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-629",
+    "originalPublic": 8,
+    "originalHidden": 1,
+    "existingPublic": 8,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-626",
+    "originalPublic": 9,
+    "originalHidden": 1,
+    "existingPublic": 9,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-627",
+    "originalPublic": 8,
+    "originalHidden": 1,
+    "existingPublic": 8,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-617",
+    "originalPublic": 8,
+    "originalHidden": 0,
+    "existingPublic": 8,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-448",
+    "originalPublic": 8,
+    "originalHidden": 1,
+    "existingPublic": 8,
+    "existingHidden": 1,
+    "issues": [
+      "Node identity depends on in-process checks",
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-619",
+    "originalPublic": 8,
+    "originalHidden": 1,
+    "existingPublic": 8,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-618",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-621",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": [
+      "Node identity depends on in-process checks"
+    ]
+  },
+  {
+    "id": "a2z-620",
+    "originalPublic": 9,
+    "originalHidden": 1,
+    "existingPublic": 9,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-622",
+    "originalPublic": 9,
+    "originalHidden": 0,
+    "existingPublic": 9,
+    "existingHidden": 2,
+    "issues": [
+      "Node identity depends on in-process checks"
+    ]
+  },
+  {
+    "id": "a2z-623",
+    "originalPublic": 9,
+    "originalHidden": 1,
+    "existingPublic": 9,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-614",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-615",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-613",
+    "originalPublic": 7,
+    "originalHidden": 1,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-612",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-616",
+    "originalPublic": 10,
+    "originalHidden": 1,
+    "existingPublic": 10,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-611",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Node identity depends on in-process checks"
+    ]
+  },
+  {
+    "id": "a2z-609",
+    "originalPublic": 7,
+    "originalHidden": 1,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-610",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-452",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-141",
+    "originalPublic": 7,
+    "originalHidden": 1,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-143",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-144",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-145",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-140",
+    "originalPublic": 8,
+    "originalHidden": 0,
+    "existingPublic": 8,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-142",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-146",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-543",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-489",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-542",
+    "originalPublic": 7,
+    "originalHidden": 1,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-551",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-547",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-549",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-550",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-546",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-712",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-548",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-545",
+    "originalPublic": 7,
+    "originalHidden": 2,
+    "existingPublic": 7,
+    "existingHidden": 2,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-544",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-595",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-922",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-929",
+    "originalPublic": 7,
+    "originalHidden": 2,
+    "existingPublic": 7,
+    "existingHidden": 2,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-928",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-927",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-931",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-925",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-390",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-387",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-392",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-389",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-391",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-388",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-966",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-968",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-969",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-967",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-971",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-972",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-970",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-958",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-963",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-962",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-964",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-957",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-961",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-960",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-133",
+    "originalPublic": 7,
+    "originalHidden": 1,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-137",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-135",
+    "originalPublic": 7,
+    "originalHidden": 1,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-134",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-136",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-131",
+    "originalPublic": 7,
+    "originalHidden": 1,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-129",
+    "originalPublic": 7,
+    "originalHidden": 1,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-127",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-130",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-132",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-128",
+    "originalPublic": 9,
+    "originalHidden": 0,
+    "existingPublic": 9,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-185",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-126",
+    "originalPublic": 7,
+    "originalHidden": 1,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-116",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-125",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-124",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-115",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-123",
+    "originalPublic": 7,
+    "originalHidden": 1,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-122",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-118",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-119",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-121",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-120",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-117",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-486",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-111",
+    "originalPublic": 9,
+    "originalHidden": 0,
+    "existingPublic": 9,
+    "existingHidden": 0,
+    "issues": [
+      "Comparator mutation survived",
+      "Finite domain exhausted by public cases"
+    ]
+  },
+  {
+    "id": "a2z-110",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-109",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-112",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-139",
+    "originalPublic": 7,
+    "originalHidden": 1,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-138",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-108",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-107",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-104",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-102",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-105",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-100",
+    "originalPublic": 10,
+    "originalHidden": 1,
+    "existingPublic": 10,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-106",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": [
+      "Review typed language contract"
+    ]
+  },
+  {
+    "id": "a2z-101",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-103",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-96",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": [
+      "Review typed language contract"
+    ]
+  },
+  {
+    "id": "a2z-99",
+    "originalPublic": 6,
+    "originalHidden": 1,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-97",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-98",
+    "originalPublic": 9,
+    "originalHidden": 0,
+    "existingPublic": 9,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-573",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": [
+      "Review typed language contract"
+    ]
+  },
+  {
+    "id": "a2z-570",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-576",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-575",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-571",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-572",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-574",
+    "originalPublic": 6,
+    "originalHidden": 4,
+    "existingPublic": 6,
+    "existingHidden": 4,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-578",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-567",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": [
+      "Review typed language contract"
+    ]
+  },
+  {
+    "id": "a2z-529",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-528",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-535",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-534",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-531",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-533",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-536",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-530",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-537",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-532",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-501",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-499",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-502",
+    "originalPublic": 5,
+    "originalHidden": 1,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-500",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-506",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-504",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-505",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-503",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-507",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-508",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-509",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-510",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-520",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-526",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-527",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-525",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-519",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-523",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-524",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-518",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-522",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-521",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-516",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-517",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-515",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-511",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-514",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-512",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-513",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-498",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-497",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-496",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-287",
+    "originalPublic": 7,
+    "originalHidden": 2,
+    "existingPublic": 7,
+    "existingHidden": 2,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-292",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-297",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-300",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-298",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-299",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-296",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-303",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-304",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-323",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-321",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-320",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-318",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-317",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-315",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-319",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-324",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-316",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-325",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-322",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-851",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-603",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-640",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-633",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-780",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-308",
+    "originalPublic": 7,
+    "originalHidden": 1,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": [
+      "Independent private oracle pending"
+    ]
+  },
+  {
+    "id": "a2z-309",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-310",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-312",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-311",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-313",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-306",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-307",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-314",
+    "originalPublic": 8,
+    "originalHidden": 0,
+    "existingPublic": 8,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-327",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-326",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-329",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-810",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-276",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-1028",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": [
+      "Review typed language contract"
+    ]
+  },
+  {
+    "id": "a2z-1027",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": [
+      "Review typed language contract"
+    ]
+  },
+  {
+    "id": "a2z-1023",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-1026",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-1024",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-1025",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-984",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-983",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-982",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-979",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-981",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-977",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 2,
+    "issues": []
+  },
+  {
+    "id": "a2z-980",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-978",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-653",
+    "originalPublic": 5,
+    "originalHidden": 0,
+    "existingPublic": 5,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-652",
+    "originalPublic": 6,
+    "originalHidden": 0,
+    "existingPublic": 6,
+    "existingHidden": 1,
+    "issues": []
+  },
+  {
+    "id": "a2z-651",
+    "originalPublic": 7,
+    "originalHidden": 0,
+    "existingPublic": 7,
+    "existingHidden": 1,
+    "issues": []
+  }
+]

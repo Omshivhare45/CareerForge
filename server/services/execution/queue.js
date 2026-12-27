@@ -27,11 +27,12 @@ function createQueue(db, provider = onlineCompiler.createProvider(), config = li
   }
 
   async function find(owner, id) {
-    if (!ObjectId.isValid(id)) return null;
+    if (!owner || !ObjectId.isValid(id)) return null;
     return jobs.findOne({ _id: new ObjectId(id), owner }, { projection: publicFields });
   }
 
   async function enqueue(user, kind, body, received = new Date()) {
+    if(!user?._id)throw new ExecutionError(401,'Authentication required.');
     const spec = runner.validate(kind, body);
     if (!provider.configured) throw new ExecutionError(503, 'Code execution is not configured.');
     const owner = user._id;
@@ -54,6 +55,7 @@ function createQueue(db, provider = onlineCompiler.createProvider(), config = li
       throw new ExecutionError(429, 'Contest cooldown active. Wait before submitting again.');
     }
     const plan = await runner.prepare(spec, user, received);
+    if((kind==='sheet'||kind==='submit')&&!plan.tasks.some(t=>t.hidden))throw unavailable();
     const progress = { passedCount: 0, totalCount: plan.tasks.length };
     const job = { ...plan, progress, _id: new ObjectId(), owner, hash, active: owner, kind,
       contest: spec.contest || null, received, ready: new Date(), state: 'queued', results: [], retries: 0 };
@@ -86,9 +88,9 @@ function createQueue(db, provider = onlineCompiler.createProvider(), config = li
       $unset: { progress: '', active: '', queueSlot: '', tasks: '', spec: '', results: '', meta: '', lease: '', until: '' }
     });
   }
-  function fail(filter, err) {
+  function fail(filter, err, counts) {
     const safe = err instanceof ExecutionError ? err : unavailable();
-    return finish(filter, { state: 'failed', failure: { status: safe.status, message: safe.message } });
+    return finish(filter, { state: 'failed', failure: { status: safe.status, message: unavailable().message, verdict:'IE', counts } });
   }
 
   async function recover() {
@@ -116,10 +118,13 @@ function createQueue(db, provider = onlineCompiler.createProvider(), config = li
       $set: { state: 'queued', ready: new Date(Date.now() + delay), ...patch },
       $unset: { lease: '', until: '' }
     });
+    let dispatched = 0;
     let slot, blockedUntil = 0, uncertain = false;
     try {
       const offset = job.results.length;
-      const count = job.tasks[offset].native ? batch : 1;
+      if(!job.owner||job.kind!==job.spec.kind||!job.tasks[offset])throw unavailable();
+      const official=job.kind==='sheet'||job.kind==='submit';
+      const count = !official && job.tasks[offset].native ? batch : 1;
       const first = job.tasks[offset];
       const tasks = [first];
       for (const next of job.tasks.slice(offset + 1, offset + count)) {
@@ -137,8 +142,10 @@ function createQueue(db, provider = onlineCompiler.createProvider(), config = li
       if (!sent.modifiedCount) return false;
       let runs;
       try {
+        dispatched = tasks.length;
         runs = await provider.execute(job.spec.language, tasks);
       } catch (err) {
+        if (err.status === 429) dispatched = 0;
         const refused = err instanceof ExecutionError && err.retryAfter > 0;
         uncertain = !refused && err.status !== 429;
         if (!refused && err.status === 429) blockedUntil = Date.now() + 60000;
@@ -152,10 +159,11 @@ function createQueue(db, provider = onlineCompiler.createProvider(), config = li
         }
         throw err;
       }
-      if (!runs.length || runs.length > tasks.length ||
+      if (!Array.isArray(runs) || !runs.length || runs.length > tasks.length ||
           (runs.length < tasks.length && runs.at(-1).verdict !== 'CE')) throw unavailable();
       const rows = await Promise.all(runs.map((run,i) => runner.evaluate(job.spec,tasks[i],run)));
       job.results.push(...rows);
+      dispatched = 0;
       const progress = { passedCount: job.results.filter(row => row.passed).length, totalCount: job.tasks.length };
       const stop = rows.some(row => !['AC','WA'].includes(row.verdict) ||
         (row.verdict === 'WA' && (job.kind === 'sheet' || job.kind === 'submit')));
@@ -166,12 +174,20 @@ function createQueue(db, provider = onlineCompiler.createProvider(), config = li
         const commit = await jobs.updateOne({ ...filter, state: 'sending', until: { $gt: new Date() } },
           { $set: { state: 'recording', progress } });
         if (!commit.modifiedCount) return false;
-        await runner.record(job, response);
+        await runner.record(job);
         await finish(filter, { state: 'done', response });
       }
       return true;
     } catch (err) {
-      await fail(filter, err);
+      // A lost provider response is neither a confirmed failure nor a cancellation.
+      const counts = Array.isArray(job.tasks) && Array.isArray(job.results) ? {
+        totalCount: job.tasks.length, executedCount: job.results.length,
+        passedCount: job.results.filter(r=>r?.passed).length,
+        failedCount: job.results.filter(r=>r?.passed===false).length,
+        unknownCount: dispatched, cancelledCount: 0,
+        skippedCount: job.tasks.length - job.results.length - dispatched
+      } : undefined;
+      await fail(filter, err, counts);
       return false;
     } finally {
       if (slot) await credits.release(slot, blockedUntil, uncertain);

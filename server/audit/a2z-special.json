@@ -1,0 +1,149 @@
+{
+  "fingerprint": "272b955d6df3ce145211b59d7ec3ca6ce4f5c250083795d4d2bbd47fb0eab171",
+  "results": [
+    {
+      "id": "a2z-29",
+      "lang": "cpp",
+      "passed": 10,
+      "required": 10
+    },
+    {
+      "id": "a2z-945",
+      "lang": "cpp",
+      "passed": 5,
+      "required": 5
+    },
+    {
+      "id": "a2z-946",
+      "lang": "cpp",
+      "passed": 4,
+      "required": 4
+    },
+    {
+      "id": "a2z-574",
+      "lang": "cpp",
+      "passed": 4,
+      "required": 4
+    },
+    {
+      "id": "a2z-573",
+      "lang": "cpp",
+      "passed": 7,
+      "required": 7
+    },
+    {
+      "id": "a2z-137",
+      "lang": "cpp",
+      "passed": 7,
+      "required": 7
+    },
+    {
+      "id": "a2z-129",
+      "lang": "cpp",
+      "passed": 8,
+      "required": 8
+    },
+    {
+      "id": "a2z-138",
+      "lang": "cpp",
+      "passed": 7,
+      "required": 7
+    },
+    {
+      "id": "a2z-29",
+      "lang": "java",
+      "passed": 10,
+      "required": 10
+    },
+    {
+      "id": "a2z-945",
+      "lang": "java",
+      "passed": 5,
+      "required": 5
+    },
+    {
+      "id": "a2z-946",
+      "lang": "java",
+      "passed": 4,
+      "required": 4
+    },
+    {
+      "id": "a2z-574",
+      "lang": "java",
+      "passed": 4,
+      "required": 4
+    },
+    {
+      "id": "a2z-573",
+      "lang": "java",
+      "passed": 7,
+      "required": 7
+    },
+    {
+      "id": "a2z-137",
+      "lang": "java",
+      "passed": 7,
+      "required": 7
+    },
+    {
+      "id": "a2z-129",
+      "lang": "java",
+      "passed": 8,
+      "required": 8
+    },
+    {
+      "id": "a2z-138",
+      "lang": "java",
+      "passed": 7,
+      "required": 7
+    },
+    {
+      "id": "a2z-29",
+      "lang": "python",
+      "passed": 10,
+      "required": 10
+    },
+    {
+      "id": "a2z-945",
+      "lang": "python",
+      "passed": 5,
+      "required": 5
+    },
+    {
+      "id": "a2z-946",
+      "lang": "python",
+      "passed": 4,
+      "required": 4
+    },
+    {
+      "id": "a2z-574",
+      "lang": "python",
+      "passed": 4,
+      "required": 4
+    },
+    {
+      "id": "a2z-573",
+      "lang": "python",
+      "passed": 7,
+      "required": 7
+    },
+    {
+      "id": "a2z-137",
+      "lang": "python",
+      "passed": 7,
+      "required": 7
+    },
+    {
+      "id": "a2z-129",
+      "lang": "python",
+      "passed": 8,
+      "required": 8
+    },
+    {
+      "id": "a2z-138",
+      "lang": "python",
+      "passed": 7,
+      "required": 7
+    }
+  ]
+}

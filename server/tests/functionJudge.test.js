@@ -50,7 +50,8 @@ test('Maximum Subarray keeps hidden stress input private and rejects incomplete 
   assert.equal(stress.input.split('\n')[1].split(' ').length,100000);
   assert.throws(()=>summarize({...job,results:[]}));
   const failure = await evaluate(spec,stress,{verdict:'TLE',stderr:stress.input});
-  const result = summarize({...job,results:[failure]});
+  assert.throws(()=>summarize({...job,results:[failure]}));
+  const result = summarize({...job,tasks:[stress],results:[failure]});
   assert.equal(result.verdict,'TLE');
   assert.equal(result.results.length,0);
   assert.equal((await evaluate(spec,job.tasks[0],{verdict:'AC',stdout:'0'})).verdict,'WA');

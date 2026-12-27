@@ -1,0 +1,386 @@
+{
+  "summary": {
+    "catalog": 3,
+    "distinctDaily": 3,
+    "unmappedDaily": 0,
+    "batchSize": 25,
+    "validated": 1,
+    "remaining": 2,
+    "productionVerified": 0
+  },
+  "rows": [
+    {
+      "id": "6a27b942fbfdc94f044d5fe1",
+      "slug": "third-maximum-number",
+      "potd": true,
+      "stored": {
+        "duplicates": 0,
+        "incorrect": 0,
+        "checked": 4
+      },
+      "after": {
+        "duplicates": 0,
+        "incorrect": 0,
+        "checked": 10
+      },
+      "publicBefore": 2,
+      "privateBefore": 2,
+      "publicAfter": 3,
+      "privateAfter": 7,
+      "randomized": 500,
+      "results": {
+        "cpp": {
+          "correct": {
+            "before": {
+              "run": {
+                "verdict": "AC",
+                "passed": 2,
+                "total": 2,
+                "skipped": 0,
+                "private": 0
+              },
+              "submit": {
+                "verdict": "AC",
+                "passed": 4,
+                "total": 4,
+                "skipped": 0,
+                "private": 2
+              }
+            },
+            "current": {
+              "run": {
+                "verdict": "AC",
+                "passed": 3,
+                "total": 3,
+                "skipped": 0,
+                "private": 0
+              },
+              "submit": {
+                "verdict": "AC",
+                "passed": 10,
+                "total": 10,
+                "skipped": 0,
+                "private": 7
+              }
+            }
+          },
+          "last": {
+            "before": {
+              "run": {
+                "verdict": "AC",
+                "passed": 2,
+                "total": 2,
+                "skipped": 0,
+                "private": 0
+              },
+              "submit": {
+                "verdict": "AC",
+                "passed": 4,
+                "total": 4,
+                "skipped": 0,
+                "private": 2
+              }
+            },
+            "current": {
+              "run": {
+                "verdict": "WA",
+                "passed": 2,
+                "total": 3,
+                "skipped": 0,
+                "private": 0
+              },
+              "submit": {
+                "verdict": "WA",
+                "passed": 2,
+                "total": 10,
+                "skipped": 7,
+                "private": 7
+              }
+            }
+          }
+        },
+        "java": {
+          "correct": {
+            "before": {
+              "run": {
+                "verdict": "AC",
+                "passed": 2,
+                "total": 2,
+                "skipped": 0,
+                "private": 0
+              },
+              "submit": {
+                "verdict": "AC",
+                "passed": 4,
+                "total": 4,
+                "skipped": 0,
+                "private": 2
+              }
+            },
+            "current": {
+              "run": {
+                "verdict": "AC",
+                "passed": 3,
+                "total": 3,
+                "skipped": 0,
+                "private": 0
+              },
+              "submit": {
+                "verdict": "AC",
+                "passed": 10,
+                "total": 10,
+                "skipped": 0,
+                "private": 7
+              }
+            }
+          },
+          "last": {
+            "before": {
+              "run": {
+                "verdict": "AC",
+                "passed": 2,
+                "total": 2,
+                "skipped": 0,
+                "private": 0
+              },
+              "submit": {
+                "verdict": "AC",
+                "passed": 4,
+                "total": 4,
+                "skipped": 0,
+                "private": 2
+              }
+            },
+            "current": {
+              "run": {
+                "verdict": "WA",
+                "passed": 2,
+                "total": 3,
+                "skipped": 0,
+                "private": 0
+              },
+              "submit": {
+                "verdict": "WA",
+                "passed": 2,
+                "total": 10,
+                "skipped": 7,
+                "private": 7
+              }
+            }
+          }
+        },
+        "python": {
+          "correct": {
+            "before": {
+              "run": {
+                "verdict": "AC",
+                "passed": 2,
+                "total": 2,
+                "skipped": 0,
+                "private": 0
+              },
+              "submit": {
+                "verdict": "AC",
+                "passed": 4,
+                "total": 4,
+                "skipped": 0,
+                "private": 2
+              }
+            },
+            "current": {
+              "run": {
+                "verdict": "AC",
+                "passed": 3,
+                "total": 3,
+                "skipped": 0,
+                "private": 0
+              },
+              "submit": {
+                "verdict": "AC",
+                "passed": 10,
+                "total": 10,
+                "skipped": 0,
+                "private": 7
+              }
+            }
+          },
+          "last": {
+            "before": {
+              "run": {
+                "verdict": "AC",
+                "passed": 2,
+                "total": 2,
+                "skipped": 0,
+                "private": 0
+              },
+              "submit": {
+                "verdict": "AC",
+                "passed": 4,
+                "total": 4,
+                "skipped": 0,
+                "private": 2
+              }
+            },
+            "current": {
+              "run": {
+                "verdict": "WA",
+                "passed": 2,
+                "total": 3,
+                "skipped": 0,
+                "private": 0
+              },
+              "submit": {
+                "verdict": "WA",
+                "passed": 2,
+                "total": 10,
+                "skipped": 7,
+                "private": 7
+              }
+            }
+          }
+        },
+        "javascript": {
+          "correct": {
+            "before": {
+              "run": {
+                "verdict": "AC",
+                "passed": 2,
+                "total": 2,
+                "skipped": 0,
+                "private": 0
+              },
+              "submit": {
+                "verdict": "AC",
+                "passed": 4,
+                "total": 4,
+                "skipped": 0,
+                "private": 2
+              }
+            },
+            "current": {
+              "run": {
+                "verdict": "AC",
+                "passed": 3,
+                "total": 3,
+                "skipped": 0,
+                "private": 0
+              },
+              "submit": {
+                "verdict": "AC",
+                "passed": 10,
+                "total": 10,
+                "skipped": 0,
+                "private": 7
+              }
+            }
+          },
+          "last": {
+            "before": {
+              "run": {
+                "verdict": "AC",
+                "passed": 2,
+                "total": 2,
+                "skipped": 0,
+                "private": 0
+              },
+              "submit": {
+                "verdict": "AC",
+                "passed": 4,
+                "total": 4,
+                "skipped": 0,
+                "private": 2
+              }
+            },
+            "current": {
+              "run": {
+                "verdict": "WA",
+                "passed": 2,
+                "total": 3,
+                "skipped": 0,
+                "private": 0
+              },
+              "submit": {
+                "verdict": "WA",
+                "passed": 2,
+                "total": 10,
+                "skipped": 7,
+                "private": 7
+              }
+            }
+          },
+          "duplicateRank": {
+            "before": {
+              "run": {
+                "verdict": "AC",
+                "passed": 2,
+                "total": 2,
+                "skipped": 0,
+                "private": 0
+              },
+              "submit": {
+                "verdict": "WA",
+                "passed": 2,
+                "total": 4,
+                "skipped": 1,
+                "private": 2
+              }
+            },
+            "current": {
+              "run": {
+                "verdict": "AC",
+                "passed": 3,
+                "total": 3,
+                "skipped": 0,
+                "private": 0
+              },
+              "submit": {
+                "verdict": "WA",
+                "passed": 3,
+                "total": 10,
+                "skipped": 6,
+                "private": 7
+              }
+            }
+          },
+          "noFallback": {
+            "before": {
+              "run": {
+                "verdict": "WA",
+                "passed": 1,
+                "total": 2,
+                "skipped": 0,
+                "private": 0
+              },
+              "submit": {
+                "verdict": "WA",
+                "passed": 1,
+                "total": 4,
+                "skipped": 2,
+                "private": 2
+              }
+            },
+            "current": {
+              "run": {
+                "verdict": "WA",
+                "passed": 2,
+                "total": 3,
+                "skipped": 0,
+                "private": 0
+              },
+              "submit": {
+                "verdict": "WA",
+                "passed": 1,
+                "total": 10,
+                "skipped": 8,
+                "private": 7
+              }
+            }
+          }
+        }
+      },
+      "fingerprint": "4aa43fa046f43b992adf3613eda54a41aef6aa1f35e74f5b4745171757f45ace"
+    }
+  ],
+  "failures": [],
+  "seed": 20261227
+}

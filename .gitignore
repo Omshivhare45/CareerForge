@@ -7,3 +7,4 @@ build/
 
 scratch/
 /server/invalid_emails_report.txt
+/server/audit/.local-checkpoints/
